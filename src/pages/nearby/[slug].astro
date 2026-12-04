@@ -27,17 +27,17 @@ const schema = {
   sameAs: place.source,
 };
 ---
-<Layout title={`${place.name}｜新竹${place.group}、開放時間與交通`}
+<Layout title={`${place.name}｜新竹${place.group}、開放時間佮交通`}
   description={place.description} ogImage={place.photo.path} ogImageAlt={place.photo.alt}
   showMainAttractionCoordinates={false} jsonld={schema}>
   <section class="page-head">
     <div class="wrap">
-      <p class="crumbs"><a href="/">首頁</a> ／ <a href="/nearby/">附近景點</a> ／ {place.name}</p>
+      <p class="crumbs"><a href="/">頭頁</a> ／ <a href="/nearby/">附近的景點</a> ／ {place.name}</p>
       <span class="kicker">{place.group}</span>
       <h1>{place.name}</h1>
       <p class="lede">{place.description}</p>
       {place.hours && <p>{place.hours}</p>}
-      <a class="btn btn-primary" href={map}>地圖與導航 ↗</a>
+      <a class="btn btn-primary" href={map}>開地圖看按怎行 ↗</a>
     </div>
   </section>
   <section class="section">
@@ -46,10 +46,10 @@ const schema = {
         <img src={place.photo.path} alt={place.photo.alt} decoding="async" />
         <figcaption><a href={place.source}>相片來源：交通部觀光署觀光資料庫</a></figcaption>
       </figure>
-      <h2>基本資訊</h2>
+      <h2>基本資料</h2>
       <dl>
         <dt>地址</dt><dd>{place.address}</dd>
-        {place.phone && <><dt>景點聯絡電話</dt><dd>{place.phone}</dd></>}
+        {place.phone && <><dt>聯絡電話</dt><dd>{place.phone}</dd></>}
         {place.manager && <><dt>管理單位</dt><dd>{place.manager}</dd></>}
       </dl>
       {place.background && <>
@@ -57,25 +57,25 @@ const schema = {
         <p>{place.background}</p>
         <p><a href={place.source}>景點背景資料 · 交通部觀光署 ↗</a></p>
       </>}
-      <h2>開放時間與門票</h2>
+      <h2>開放時間佮門票</h2>
       {place.hours && <p>{place.hours}</p>}
       {place.fee && <p>{place.fee}</p>}
-      <p><a href={place.official}>查看開放資訊與景點公告 ↗</a></p>
-      <h2>交通與走法</h2>
+      <p><a href={place.official}>看開放時間佮景點公告 ↗</a></p>
+      <h2>按怎去</h2>
       <p>{place.traffic}</p>
       <ol>
-        <li>{place.group === '舊城步行' ? '從城隍廟夜市或新竹車站出發。' : '從新竹車站出發，按下方地圖選擇步行或轉乘。'}</li>
-        <li>抵達 {place.address}，依現場指引進出。</li>
-        <li>有多一點時間，可以接著走下一站。{related.map(item => <a class="related" href={`/nearby/${item.slug}/`}>{item.name}</a>)}</li>
+        <li>{place.group === '舊城行踏' ? '對城隍廟夜市抑是新竹火車站出發。' : '對新竹火車站出發，開地圖揀行路抑是換車。'}</li>
+        <li>行到 {place.address}，綴現場指示入去。</li>
+        <li>閣有時間，會當紲落去行下一站。{related.map(item => <a class="related" href={`/nearby/${item.slug}/`}>{item.name}</a>)}</li>
       </ol>
-      <h2>遊客評價</h2>
-      <p><a href={map}>查看 {place.name} 的 Google 地圖評分與遊客照片 ↗</a></p>
-      <h2>常見問題</h2>
-      <details><summary>在哪裡看開放時間和門票？</summary><p><a href={place.official}>查看景點公告 ↗</a></p></details>
-      <details><summary>在哪裡看遊客相片？</summary><p><a href={map}>開啟這個景點的 Google 地圖 ↗</a></p></details>
-      <details><summary>{place.name} 在哪裡？</summary><p>{place.address}。<a href={map}>開啟地圖 ↗</a></p></details>
-      <details><summary>從市區怎麼去？</summary><p>{place.traffic}</p></details>
-      <details><summary>還可以順遊哪裡？</summary><p><a href="/nearby/">看同一區的景點</a>，也可以把<a href="/routes/">城隍廟夜市</a>排在同一天。</p></details>
+      <h2>遊客的評價</h2>
+      <p><a href={map}>開 {place.name} 的 Google 地圖看評分佮遊客相片 ↗</a></p>
+      <h2>定定有人問</h2>
+      <details><summary>佇佗位看開放時間佮門票？</summary><p><a href={place.official}>看景點公告 ↗</a></p></details>
+      <details><summary>佇佗位看遊客翕的相？</summary><p><a href={map}>開這个景點的 Google 地圖 ↗</a></p></details>
+      <details><summary>{place.name} 佇佗位？</summary><p>{place.address}。<a href={map}>開地圖 ↗</a></p></details>
+      <details><summary>對市區按怎去？</summary><p>{place.traffic}</p></details>
+      <details><summary>閣會使順紲去佗位？</summary><p><a href="/nearby/">看仝一區的景點</a>，嘛會當共<a href="/routes/">城隍廟夜市</a>排佇仝一工。</p></details>
     </div>
   </section>
 </Layout>
