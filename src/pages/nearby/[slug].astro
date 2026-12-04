@@ -15,6 +15,15 @@ const map = 'https://www.google.com/maps/search/?api=1&query=' +
 const nearby = places.filter(item => item.photo && item.group === place.group && item.slug !== place.slug);
 const index = nearby.findIndex(item => places.indexOf(item) > places.indexOf(place));
 const related = (index < 0 ? nearby : [...nearby.slice(index), ...nearby.slice(0, index)]).slice(0, 3);
+const ticketSource = place.feeSource ?? place.official;
+const coast = ['hsinchu-fishing-port', 'gangnan-canal-park', 'xiangshan-crab-trail', 'xiangshan-station', 'xiangshan-tianhou-temple'];
+const lodging = coast.includes(place.slug)
+  ? '欲食廟口暗頓閣去海墘，歇佇新竹站前抑是中正路一帶，隔工照班次佮潮水出門。若行程攏排海墘，揀住宿前先看出入的交通佮暗頓的所在。'
+  : place.group === '車站佮公園'
+    ? '行程以動物園、麗池佮玻工館為主，揀公園路抑是車站後站一帶做住宿起點。若欲行去廟口食暗頓，就揀前站到中正路彼段。'
+    : place.group === '近郊半晡行踏'
+      ? '遮適合對市區做半晡來回。歇佇新竹站前方便轉乘；若隔工是竹科行程，揀光復路沿線的住宿，出門前先看車程。'
+      : '若暗時欲行去城隍廟夜市食飯，揀中山路、中正路抑是站前一帶的住宿。隔工欲坐早班車，揀行去前站較直接的所在。';
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'TouristAttraction',
@@ -35,25 +44,70 @@ const schema = {
       <p class="crumbs"><a href="/">頭頁</a> ／ <a href="/nearby/">附近的景點</a> ／ {place.name}</p>
       <span class="kicker">{place.group}</span>
       <h1>{place.name}</h1>
-      <p class="lede">{place.description}</p>
+      <p class="lede">{place.kind} · {place.group}</p>
       {place.hours && <p>{place.hours}</p>}
-      <a class="btn btn-primary" href={map}>開地圖看按怎行 ↗</a>
+      <div class="guide-links">
+        <a class="btn btn-primary" href={map}>開地圖看按怎行 ↗</a>
+        <a class="btn btn-ghost" href={map}>看 Google 地圖評分 ↗</a>
+      </div>
     </div>
   </section>
+
   <section class="section stewardship" aria-labelledby="about-place">
     <div class="wrap detail">
+      <h2>探索{place.name}</h2>
+      <p>{place.description}</p>
+      <h2>行踏建議</h2>
+      <p>{place.tip}</p>
+      <h2>景點特色</h2>
+      <p>{place.walk[1]}。</p>
       <h2 id="about-place">關於{place.name}</h2>
       {place.managementNote
         ? <p>{place.managementNote}</p>
         : <p>參觀聯絡：{place.visitContact}。開放範圍佮活動照景點公告。</p>}
-      <p>{place.background}</p>
-      <p><a href={place.official}>看景點公告 ↗</a> · <a href={place.source}>景點資料來源 ↗</a>
-        {place.managementSource && <> · <a href={place.managementSource}>管理資料來源 ↗</a></>}
+      <p class="guide-links">
+        <a href={place.official}>看景點公告 ↗</a>
+        <a href={place.source}>景點資料來源 ↗</a>
+        {place.managementSource && <a href={place.managementSource}>管理資料來源 ↗</a>}
       </p>
     </div>
   </section>
+
   <section class="section">
     <div class="wrap detail">
+      <h2 id="visitor-info">基本資料</h2>
+      <table aria-labelledby="visitor-info">
+        <tbody>
+          <tr><th scope="row">景點</th><td>{place.name}</td></tr>
+          <tr><th scope="row">類型</th><td>{place.kind}</td></tr>
+          <tr><th scope="row">地址</th><td>{place.address}</td></tr>
+          <tr><th scope="row">建議留偌久</th><td>{place.duration}</td></tr>
+          <tr><th scope="row">開放時間</th><td>{place.hours}</td></tr>
+          <tr><th scope="row">門票</th><td>{place.fee || <a href={ticketSource}>看場館入場佮收費資訊 ↗</a>}</td></tr>
+          {place.phone && <tr><th scope="row">聯絡電話</th><td><a href={`tel:${place.phone.replace(/[^\d+]/g, '')}`}>{place.phone}</a></td></tr>}
+          <tr><th scope="row">{place.manager ? '管理抑是營運單位' : '參觀聯絡'}</th><td>{place.manager ?? place.visitContact}</td></tr>
+        </tbody>
+      </table>
+      <h2>開放時間</h2>
+      <p>{place.hours} <a href={place.official}>看開放公告 ↗</a></p>
+      <h2>門票佮費用</h2>
+      {place.fee && <p>{place.fee}</p>}
+      <p><a href={ticketSource}>看入場、優待抑是活動收費資訊 ↗</a></p>
+      <h2>按怎去</h2>
+      <p>{place.traffic}</p>
+      <p><a href={map}>開 {place.name} 的地圖 ↗</a></p>
+
+      <h2>到現場看啥物</h2>
+      <h3>歷史佮所在的故事</h3>
+      <p>{place.background}</p>
+      <h3>建築抑是地景</h3>
+      <p>{place.look}</p>
+      <h2>沿路按怎行</h2>
+      <ol>{place.walk.map(step => <li>{step}</li>)}</ol>
+      <h2>行踏愛注意的代誌</h2>
+      <p>{place.notice}</p>
+      <h2>翕相徛佗位</h2>
+      <p>{place.photoTip}</p>
       <div class:list={['photos', { 'photos--pair': place.gallery?.length }]}>
         {[place.photo, ...(place.gallery ?? [])].map(photo => (
           <figure>
@@ -62,35 +116,24 @@ const schema = {
           </figure>
         ))}
       </div>
-      <h2>基本資料</h2>
-      <dl>
-        <dt>地址</dt><dd>{place.address}</dd>
-        {place.phone && <><dt>聯絡電話</dt><dd>{place.phone}</dd></>}
-        {place.manager && <><dt>管理單位</dt><dd>{place.manager}</dd></>}
-      </dl>
-      <h2>行到現場看啥物</h2>
-      <p>{place.look}</p>
-      <h2>開放時間佮門票</h2>
-      {place.hours && <p>{place.hours}</p>}
-      {place.fee && <p>{place.fee}</p>}
-      <p><a href={place.official}>看開放時間佮景點公告 ↗</a></p>
-      <h2>按怎去</h2>
-      <p>{place.traffic}</p>
-      <p><a href={map}>開 {place.name} 的地圖 ↗</a></p>
-      <h2>沿路按怎行</h2>
-      <ol>{place.walk.map(step => <li>{step}</li>)}</ol>
-      <h2>翕相徛佗位</h2>
-      <p>{place.photoTip}</p>
-      <h2>閣會使順紲去</h2>
-      <ul>{related.map(item => <li><a href={`/nearby/${item.slug}/`}>{item.name}</a></li>)}</ul>
+      <h2>歇佇佗位較順路</h2>
+      <p>{lodging}</p>
       <h2>遊客的評價</h2>
-      <p><a href={map}>開 {place.name} 的 Google 地圖看評分佮遊客相片 ↗</a></p>
+      <p><a href={map}>開 {place.name} 的 Google 地圖看評分、留言佮遊客相片 ↗</a></p>
+      <h2>交通指南佮地圖</h2>
+      <p>{place.address}。<a href={map}>開 {place.name} 的 Google 地圖 ↗</a></p>
+
       <h2>定定有人問</h2>
-      <details><summary>佇佗位看開放時間佮門票？</summary><p><a href={place.official}>看景點公告 ↗</a></p></details>
-      <details><summary>{place.faq.q}</summary><p>{place.faq.a}</p></details>
+      <details><summary>參觀愛留偌久？</summary><p>建議留 {place.duration}，閣照現場動線佮開放時間調整。</p></details>
+      <details><summary>佇佗位看開放時間佮門票？</summary><p>{place.hours} {place.fee} <a href={ticketSource}>看入場資訊 ↗</a></p></details>
+      {[place.faq, ...place.extraFaq].map(item => (
+        <details><summary>{item.q}</summary><p>{item.a}</p></details>
+      ))}
       <details><summary>{place.name} 佇佗位？</summary><p>{place.address}。<a href={map}>開地圖 ↗</a></p></details>
       <details><summary>對市區按怎去？</summary><p>{place.traffic}</p></details>
       <details><summary>閣會使順紲去佗位？</summary><p><a href="/nearby/">看仝一區的景點</a>，嘛會當共<a href="/routes/">城隍廟夜市</a>排佇仝一工。</p></details>
+      <h2>閣會使順紲去</h2>
+      <ul>{related.map(item => <li><a href={`/nearby/${item.slug}/`}>{item.name}</a></li>)}</ul>
     </div>
   </section>
 </Layout>
@@ -102,7 +145,9 @@ const schema = {
   figure { margin: 0; }
   figure img { width: 100%; height: auto; max-height: 540px; object-fit: contain; display: block; border-radius: 12px; }
   figcaption { margin-top: 8px; }
-  dt { font-weight: 700; }
-  dd { margin: 0 0 12px; }
+  .guide-links { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 28px; }
+  th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  th { width: min(30%, 145px); }
   details { padding: 10px 0; }
 </style>
