@@ -1,0 +1,652 @@
+[
+  {
+    "slug": "east-gate",
+    "group": "舊城步行",
+    "name": "迎曦門(東門城)",
+    "description": "在東門圓環看竹塹城留下的迎曦門，從廣場取景，把石砌城台和上層城樓一起拍進去。",
+    "traffic": "由新竹車站沿中正路行到東門圓環，利用行人動線進廣場。",
+    "address": "新竹市東區中正路、東門街等9條街交叉圓環處",
+    "photo": {
+      "path": "/images/nearby/east-gate.jpg",
+      "alt": "迎曦門(東門城)",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/018_%E8%BF%8E%E6%9B%A6%E9%96%80%28%E6%9D%B1%E9%96%80%E5%9F%8E%29/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000029",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=38b68f40-2bec-425a-887f-ae981d13b996&module=travel",
+    "background": "國定古蹟名稱為「竹塹城迎曦門」"
+  },
+  {
+    "slug": "city-moat",
+    "group": "舊城步行",
+    "name": "護城河",
+    "description": "從東門城順著河岸走，中央路到世界街一段有水生植物、坡道和圓形藝文舞台。",
+    "traffic": "從東門圓環接河岸步道，朝中央路及世界街走。",
+    "address": "新竹市東區林森路經東門城至世界街口",
+    "photo": {
+      "path": "/images/nearby/city-moat.jpg",
+      "alt": "護城河",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E8%AD%B7%E5%9F%8E%E6%B2%B3/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000042",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=8c261846-b01c-4dc4-9ec4-a145d302f5c1&module=travel",
+    "background": "護城河位於市中心地帶，毗鄰火車站前廣場結合東門城，由點連線成面，為市中心具親水性之休憩區。105年於中央路、世界街段引地下水進河道、栽種水生植物，增加無障礙坡道並設置錯落於河中間的飛石及開放式的圓形藝文舞台等，增添城市中「水與綠」的空間。109年則以「修舊如舊」精神，翻新林森路至中央路段的護城河岸的老舊設施。"
+  },
+  {
+    "slug": "changhe-temple",
+    "group": "舊城步行",
+    "name": "長和宮",
+    "description": "從廟口沿北門街往北走，長和宮的媽祖信仰連結了舊城商街與早年港口生活。",
+    "traffic": "從城隍廟夜市沿北門街步行到135號。",
+    "address": "新竹市北區北門街135號",
+    "photo": {
+      "path": "/images/nearby/changhe-temple.jpg",
+      "alt": "長和宮",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E9%95%B7%E5%92%8C%E5%AE%AE/01.jpg"
+    },
+    "hours": "04:00~22:00",
+    "phone": "(03)5267510",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000022",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=a4ec503b-0bfc-4af5-8b4c-0c5a3ac50597&module=travel",
+    "background": "長和宮的興修與新竹地區的郊商有密切的關係，1819年(嘉慶24年)即由郊戶所共同出資重修，1866(同治5)年再由郊戶出資重修。這些郊商求近便而以長和宮為議事之地點，使得長和宮成為塹郊的會館，而廟中供奉的媽祖及水仙尊王均為航海神，成為各郊商的信仰中心。"
+  },
+  {
+    "slug": "prefectural-hall",
+    "group": "舊城步行",
+    "name": "新竹市政府(新竹州廳)",
+    "description": "在中正路看新竹州廳的對稱立面和入口門廊，這座古蹟至今仍是市府辦公場所。",
+    "traffic": "從東門城沿中正路往北走到市政府。",
+    "address": "新竹市北區中正路120號",
+    "photo": {
+      "path": "/images/nearby/prefectural-hall.jpg",
+      "alt": "新竹市政府(新竹州廳)",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/015_%E6%96%B0%E7%AB%B9%E5%B8%82%E6%94%BF%E5%BA%9C%28%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%BB%B3%29/01.jpg"
+    },
+    "hours": "週一至週五8:00-12:00，13:00-17:00",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000026",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=b7b47373-fb13-4c12-b49c-4496ac3bce4e&module=travel",
+    "background": "新竹州廳是日治時期的行政建築。沿中正路看紅磚外牆、窗列和中央門廊，再走到中山路一帶，便能把行政建築與廟埕街區放在同一趟散步裡。",
+    "manager": "新竹市政府"
+  },
+  {
+    "slug": "hsinchu-station",
+    "group": "舊城步行",
+    "name": "新竹火車站",
+    "description": "先在站前廣場退一步看屋頂與鐘塔，再沿中正路走向東門城，把車站放在舊城散步的第一站。",
+    "traffic": "搭台鐵到新竹站，從前站出站。",
+    "address": "新竹市東區中華路二段445號",
+    "photo": {
+      "path": "/images/nearby/hsinchu-station.jpg",
+      "alt": "新竹火車站",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E6%96%B0%E7%AB%B9%E7%81%AB%E8%BB%8A%E7%AB%99/01.jpg"
+    },
+    "hours": "平日6:00~24:00",
+    "phone": "(03)5237441",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000027",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=fa91be25-8a2a-402b-b749-4d7be3d70b58&module=travel",
+    "background": "國定古蹟名稱為「新竹火車站」",
+    "manager": "國營臺灣鐵路股份有限公司"
+  },
+  {
+    "slug": "prefectural-library",
+    "group": "舊城步行",
+    "name": "新竹州圖書館",
+    "description": "走到文化街看舊州圖書館的街角立面，再接中央路的美術館與官舍。",
+    "traffic": "從中央路轉文化街，到文化街8號。",
+    "address": "新竹市東區文化街8號",
+    "photo": {
+      "path": "/images/nearby/prefectural-library.jpg",
+      "alt": "新竹州圖書館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%9C%96%E6%9B%B8%E9%A4%A8/01.jpg"
+    },
+    "hours": "07:00-21:00",
+    "phone": "(03)5228587",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000014",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=2fc69f2e-37ef-46fb-9104-53b60393a4a3&module=travel",
+    "background": "市定古蹟名稱為「新竹州圖書館」"
+  },
+  {
+    "slug": "police-chief-residence",
+    "group": "舊城步行",
+    "name": "新竹州警務部部長官舍",
+    "description": "從中央路看日式官舍的屋瓦與庭院尺度，和同一條路的舊市役所形成對照。",
+    "traffic": "由新竹市美術館沿中央路走到132號。",
+    "address": "新竹市中央路132號",
+    "photo": {
+      "path": "/images/nearby/police-chief-residence.jpg",
+      "alt": "新竹州警務部部長官舍",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/002_%E6%96%B0%E7%AB%B9%E5%B7%9E%E8%AD%A6%E5%8B%99%E9%83%A8%E9%83%A8%E9%95%B7%E5%AE%98%E8%88%8D/01.jpg"
+    },
+    "hours": "開館時間：11:00-17:00，休館時間：周一、民俗節日、選舉日(實際開館時間，以現場公告為主。)",
+    "phone": "(03)5350132",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000013",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=ddbaf7fd-4fe9-4539-b5ef-a95b6ead2eb8&module=travel",
+    "background": "市定古蹟名稱為「新竹州警務部部長官舍」注意事項：詳細開館時間及展覽內容，請洽新竹市文化局。"
+  },
+  {
+    "slug": "city-art-museum",
+    "group": "舊城步行",
+    "name": "新竹市美術館",
+    "description": "從舊市役所的立面進入當代展覽，參觀後可沿中央路接官舍和護城河。",
+    "traffic": "從東門城往中央路116號走。",
+    "address": "新竹市東區中央路116號",
+    "photo": {
+      "path": "/images/nearby/city-art-museum.jpg",
+      "alt": "新竹市美術館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8/01.jpg"
+    },
+    "hours": "9:00-17:00(週一及民俗節日休館)",
+    "phone": "(03)5247218",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000010",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=8d673bf5-a68d-45c8-aae5-609ded9e3bfe&module=travel",
+    "background": "市定古蹟名稱為「新竹市役所」"
+  },
+  {
+    "slug": "image-museum",
+    "group": "舊城步行",
+    "name": "影像博物館",
+    "description": "在中正路看昔日有樂館的戲院外觀，要看電影就先對照館方當日場次。",
+    "traffic": "從新竹站沿中正路步行到65號。",
+    "address": "新竹市東區中正路65號",
+    "photo": {
+      "path": "/images/nearby/image-museum.jpg",
+      "alt": "影像博物館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/005_%E5%BD%B1%E5%83%8F%E5%8D%9A%E7%89%A9%E9%A4%A8/01.jpg"
+    },
+    "hours": "週二至週日9:30-21:00，週一休館",
+    "phone": "(03)5285840",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000005",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=faf64bae-1d4c-479d-b4fb-ac215ac2c398&module=travel",
+    "background": "詳細開館時間、票價及內容，請洽紛絲專頁。"
+  },
+  {
+    "slug": "living-arts-center",
+    "group": "舊城步行",
+    "name": "國立新竹生活美學館",
+    "description": "從武昌街進生活美學館看展，把室內展覽安排在夜市用餐前。",
+    "traffic": "由城隍廟周邊走到武昌街110號。",
+    "address": "新竹市東區武昌街110號",
+    "photo": {
+      "path": "/images/nearby/living-arts-center.jpg",
+      "alt": "國立新竹生活美學館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/001_%E5%9C%8B%E7%AB%8B%E6%96%B0%E7%AB%B9%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%B8%E9%A4%A8/01.jpg"
+    },
+    "hours": "9:00-17:00",
+    "phone": "(03)5263176",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000001",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=cd885290-8848-466d-acc3-2bee6891ae34&module=travel",
+    "background": "品味百年歷史建築風華在新竹市舊城區，錯落散布著充滿著故事的建築，新竹公會堂建築群，是其中一個值得您停駐探索的好所在，尤其重建修復之後的生活美學館，更是充滿人文氣息，建築物的和式、洋式設計元素的混搭，讓整個建築的表情都豐富了起來。這座已百年歷史的建築物，可是見證了新竹的藝文發展史，不只是社會教育的館所，更是推廣生活文化、生活藝術的場域，在和洋折衷的百年建築裡的展館空間欣賞各式的藝術創作，在修復後更美的美學館拍美照，看著重錘式工法的窗戶灑落的光影，真美！#國立新竹生活美學館原為臺灣省政府於民國42年設置之省立社會教育館，在民國44年正式開館。民國97年改隸行政院文化建設委員會，更名為國立新竹生活美學館。",
+    "manager": "國立新竹生活美學館"
+  },
+  {
+    "slug": "martial-arts-hall",
+    "group": "舊城步行",
+    "name": "新竹少年刑務所演武場",
+    "description": "從廣州街巷口走進演武場，看木構空間與庭院，將舊城西側的古蹟排進散步路線。",
+    "traffic": "從城隍廟往市區西側走，轉廣州街20巷。",
+    "address": "新竹市北區廣州街20巷18號、20號",
+    "photo": {
+      "path": "/images/nearby/martial-arts-hall.jpg",
+      "alt": "新竹少年刑務所演武場",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E5%B0%91%E5%B9%B4%E5%88%91%E5%8B%99%E6%89%80%E6%BC%94%E6%AD%A6%E5%A0%B4/01.jpg"
+    },
+    "hours": "週二至週日，上午9時至下午5時，免費入館",
+    "phone": "(03)5239705",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000006",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=422332f1-e29b-4adc-bb81-d6c9d02e8c17&module=travel",
+    "background": "市定古蹟名稱為「新竹少年刑務所演武場」。詳細開館時間及展覽內容，請洽新竹市文化局。"
+  },
+  {
+    "slug": "meatball-museum",
+    "group": "舊城步行",
+    "name": "進益摃丸文化會館",
+    "description": "在北門街看貢丸製作與地方飲食的關係，逛完再回廟口吃一碗貢丸湯。",
+    "traffic": "從廟口沿北門街走到會館門口。",
+    "address": "新竹市北區北門街31號",
+    "photo": {
+      "path": "/images/nearby/meatball-museum.jpg",
+      "alt": "進益摃丸文化會館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%80%B2%E7%9B%8A%E6%91%83%E4%B8%B8%E6%96%87%E5%8C%96%E6%9C%83%E9%A4%A8/01.jpg"
+    },
+    "hours": "9:00~21:00全年無休 (除夕至初五期間之營業時間為9:00~17:00)",
+    "phone": "(03)5251952",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000070",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=fcea87a9-3868-4412-b087-3777e3b74bd9&module=travel",
+    "background": "在2002年，進益摃丸決然從食品、伴手禮走向寓教於樂的文化服務，著手進行「地方文史導覽解說」，並推出好玩又好吃的「摃丸DIY教學」，讓大小朋友體驗新竹摃丸最傳統的手工製丸，也將進益摃丸第一、二代人的辛苦歷程、獨門手藝傳承下來。民眾在體驗傳統手搥、手捏摃丸的過程中，也體會惜物與知足，完成後就能品嘗自己手作的摃丸湯。"
+  },
+  {
+    "slug": "rose-bookstore",
+    "group": "舊城步行",
+    "name": "玫瑰色二手書店",
+    "description": "把逛二手書安排在廟口餐後，沿西大路進店慢慢翻書。",
+    "traffic": "由中山路轉往店家地址，依門牌找入口。",
+    "address": "新竹市北區集賢街19號",
+    "photo": {
+      "path": "/images/nearby/rose-bookstore.jpg",
+      "alt": "玫瑰色二手書店",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E7%8E%AB%E7%91%B0%E8%89%B2%E4%BA%8C%E6%89%8B%E6%9B%B8%E5%BA%97/01.jpg"
+    },
+    "hours": "週一 - 週日12:00-21:00，週四公休",
+    "phone": "(03)5230331",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000067",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=91ae0879-1af0-4696-8c31-9e77fcdc5a53&module=travel",
+    "background": "新竹市擁有百年歷史，城市開發的早，也留下許多老宅建築記錄下早已翻篇的歷史美學。近年老屋創生行動也在新竹蓬勃發展，各式特色老宅結合青年創意發想經營，為新竹市帶來一陣新穎生氣，今天想跟大家介紹的便是位在北區集賢街的「玫瑰色二手書店」。"
+  },
+  {
+    "slug": "east-market",
+    "group": "舊城步行",
+    "name": "新竹東門市場",
+    "description": "順著市場通道走進攤位之間，白天看採買，想吃晚餐則按店家營業時段安排行程。",
+    "traffic": "從東門圓環走向大同路，以東門市場入口為終點。",
+    "address": "新竹市東區大同路86號3樓",
+    "photo": {
+      "path": "/images/nearby/east-market.jpg",
+      "alt": "市場外觀",
+      "url": "https://map.culture.tw/com/upload/baseImage/2025-01-12/147cf959-317c-45ee-bab4-ab417bf8b434/%E5%B8%82%E5%A0%B4%E5%A4%96%E8%A7%80.jpg"
+    },
+    "hours": "基地辦公室(「青創加速基地」) 位於新竹東門市場三樓開放時間為週一至週六 09:00-18:00（12:00-13:00為午休時段），另依政府公告之國定假日休假。更多資訊請上青創加速基地臉書專頁：https://www.facebook.com/profile.php?id=61591756221499&sk=about",
+    "phone": "(03)5715131",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a25000000e_000040",
+    "official": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a25000000e_000040",
+    "background": "新竹東門市場是新竹市最早設立、面積最大的零售市場，鄰近著名的新竹迎曦門圓環，所開展的「東門商圈」範圍有許多古蹟及歷史建築、新竹護城河，富含常民生活與當代文化。由於鄰近火車站的交通便利性，是許多外地遊客到訪新竹舊城商圈的第一站。【東門市場：見證舊城商圈黃金年代】新竹東門市場（前身為新竹市場）設立於1900年，位於古竹塹城的東門區域，曾是全台最大的零售市場。東門市場擁有全新竹第一座電動手扶梯，在全盛時期可謂是舊城商圈的「旗艦」市場，全市有超過一半的重要商號都進駐於此。除了販售生鮮、蔬果與雜貨，更販售許多進口舶來品，提供美容美髮、流行服飾、衣物修改、古董市集、畫室、音樂教室、沙茶火鍋等多元服務。"
+  },
+  {
+    "slug": "central-park",
+    "group": "舊城步行",
+    "name": "中央公園",
+    "description": "在中央公園留一段坐下休息的時間，從中央路的館舍切換到戶外綠地。",
+    "traffic": "由中央路沿街步行，依公園入口導航進出。",
+    "address": "新竹市東區中央路與東大路旁",
+    "photo": {
+      "path": "/images/nearby/central-park.jpg",
+      "alt": "中央公園",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000038",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=b42f05c6-e7ae-4c0d-a30e-754510663c3d&module=travel",
+    "background": "中央公園位於中央路與東大路旁，面積約0.77公頃，從民國80年啟用至今，承載著許多新竹市父母親的兒時回憶，105年9月「中央公園兒童遊憩再生工程」完工，以「兒童遊憩」為主題，把中央公園打造成融合「動態體驗、探索學習、保留大量綠地」的親子遊樂園；引進經歐盟認證、造型多樣、設計精巧的遊具，使中央公園成為一座具有特色的公園。"
+  },
+  {
+    "slug": "changhe-park",
+    "group": "舊城步行",
+    "name": "長和公園",
+    "description": "逛完北門街及長和宮後，轉到公園休息，把巷內散步與廟埕參觀接在一起。",
+    "traffic": "從長和宮一帶步行，導航到長和公園入口。",
+    "address": "新竹市北區",
+    "photo": {
+      "path": "/images/nearby/changhe-park.jpg",
+      "alt": "長和公園",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%95%B7%E5%92%8C%E5%85%AC%E5%9C%92/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000037",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=b6cb0405-d324-41af-b2b9-905eaae20233&module=travel",
+    "background": "長和公園，從民國81年落成後沒有大規模整修，在公園附近有新竹知名的外媽祖廟「長和宮」及許多著名小吃，是附近居民交流集會的好所在。當中的大榕樹是長和公園很重要的地方意象，設計團隊設立「榕樹公廣場」，並新增花架涼亭及休憩座椅，以及環園慢跑道和籃球場等運動設施，打造「全齡生活圈」。"
+  },
+  {
+    "slug": "nanda-police-dormitory",
+    "group": "車站與公園",
+    "name": "南大路警察宿舍",
+    "description": "在南大路沿街看日式宿舍群的木造立面及院落，參觀時按各館舍入口指引走。",
+    "traffic": "由車站出發到南大路宿舍群，依門牌辨識入口。",
+    "address": "新竹市東區南大路145號、147號、162號、166號",
+    "photo": {
+      "path": "/images/nearby/nanda-police-dormitory.jpg",
+      "alt": "南大路警察宿舍",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E5%8D%97%E5%A4%A7%E8%B7%AF%E8%AD%A6%E5%AF%9F%E5%AE%BF%E8%88%8D/01.jpg"
+    },
+    "hours": "週二至週日10:00-18:00（最後入場時間17:30）（每周一休館，逢連續假日開館，連假後隔日休館。實際開館時間，以現場公告為主。)",
+    "phone": "(03)5623006",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000004",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=97258285-0004-4116-9cf4-c1dd9d1cce33&module=travel",
+    "background": "歷史建築名稱為「南大路警察宿舍」。詳細開館時間及展覽內容，請洽新竹市文化局。"
+  },
+  {
+    "slug": "zhulian-temple",
+    "group": "車站與公園",
+    "name": "竹蓮寺",
+    "description": "在竹蓮寺看觀音信仰與廟埕日常，從夜市的熱鬧街區轉到竹蓮街參拜。",
+    "traffic": "由城隍廟沿南大路方向步行，轉入竹蓮街。",
+    "address": "新竹市東區竹蓮街100號",
+    "photo": {
+      "path": "/images/nearby/zhulian-temple.jpg",
+      "alt": "竹蓮寺",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E7%AB%B9%E8%93%AE%E5%AF%BA/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5244299",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000023",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=1725bee4-ba9f-4c14-ba70-45106e374d6e&module=travel",
+    "background": "竹蓮寺原來是鄭氏遺民的小祠堂，一日有位鄉民路過，見樹下有座觀音像，便迎入供奉，鄉民隨之前往祈福，據說非常靈驗，至乾隆48年，新竹的墾首王世傑捐地，建了這座古色古香的廟宇，寺中花窗精雕細琢，一牆一瓦皆仿古製，亦懸有多幅名畫與古匾，成為珍貴的文化資產，同時也是新竹市香火鼎盛的廟宇。"
+  },
+  {
+    "slug": "hsinchu-park",
+    "group": "車站與公園",
+    "name": "新竹公園",
+    "description": "先沿公園園路走到湖邊看倒影，再依興趣加排玻璃工藝館或動物園。",
+    "traffic": "由新竹站依導航走向公園入口，步行入園。",
+    "address": "新竹市東區位於光復路底左轉公園路",
+    "photo": {
+      "path": "/images/nearby/hsinchu-park.jpg",
+      "alt": "新竹公園",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/009_%E6%96%B0%E7%AB%B9%E5%85%AC%E5%9C%92/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5319756",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000020",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=12be8a8c-2692-4472-8656-c0093db82a5e&module=travel",
+    "background": "麗池可說是許多新竹人年少時期最美的記憶，隨便問問那個五年級以上的市民，誰不曾在麗池划過船、談過小戀愛？這個小湖泊一如她的名字那般，美麗而引人，雖然現在的麗池不再能夠輕舟搖槳，但經過整治之後，九曲橋與涼亭婉蜒湖上，加上周邊有風livehouse、玻璃工藝博物館、湖畔料亭等典雅的建築相襯，以及湖畔旁的花草扶疏，林林蒼翠，湖中又有幾尾調皮的錦鯉弄波，湖面天鵝悠遊嬉戲，這番景致優雅的令人心曠神怡。"
+  },
+  {
+    "slug": "glass-museum",
+    "group": "車站與公園",
+    "name": "玻璃工藝博物館",
+    "description": "在玻璃工藝博物館看玻璃的透光、色彩與成形細節，展後可接新竹公園的戶外散步。",
+    "traffic": "從新竹公園循館舍指標走到博物館入口。",
+    "address": "新竹市東區東大路一段2號",
+    "photo": {
+      "path": "/images/nearby/glass-museum.jpg",
+      "alt": "玻璃工藝博物館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E7%8E%BB%E7%92%83%E5%B7%A5%E8%97%9D%E5%8D%9A%E7%89%A9%E9%A4%A8/01.jpg"
+    },
+    "hours": "週二~ 週日 09:00~17:00，每週一、除夕及選舉日休館，售票至16:30",
+    "phone": "(03)5222194",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000011",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=6d9e8b7f-3f55-4a4c-8838-b07439fb83e1&module=travel",
+    "background": "付費資訊：全票： 50元（一般民眾適用）；優待票： 30元（軍、警、學生憑證購票或20人（含）以上團體適用）免票對象：新竹市民憑身份證、市民卡或駕照證明可免票入館。年滿65歲者及未滿6歲之兒童。身心障礙者憑手冊免票入館，其監護人或必要之陪伴者一人，憑該手冊得予免票入館。新竹市各國中、小學申請團體參觀。徒步健行 : 新竹火車站出站=>前後站地下道往後火車站=>出道後左轉走到東大陸橋下=>右轉往前直走至公園路=>進入新竹公園內即到玻璃工藝博物館。"
+  },
+  {
+    "slug": "confucius-temple",
+    "group": "車站與公園",
+    "name": "新竹孔廟",
+    "description": "走到孔廟前庭看中軸與屋脊線條，拍全景時從入口方向把前庭留在畫面中。",
+    "traffic": "從新竹公園沿食品路方向找孔廟入口。",
+    "address": "新竹市東區公園路、東山路口",
+    "photo": {
+      "path": "/images/nearby/confucius-temple.jpg",
+      "alt": "新竹孔廟",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%AD%94%E5%BB%9F/01.jpg"
+    },
+    "hours": "週二~週日(國定假日休館)",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000024",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=9975f04e-4ab5-4944-ae6a-6c3cc40cf617&module=travel",
+    "background": "歷史建築名稱為「新竹市孔廟」"
+  },
+  {
+    "slug": "hsinchu-zoo",
+    "group": "車站與公園",
+    "name": "新竹市立動物園",
+    "description": "把動物園排在吃夜市前，入園先看導覽圖，按動物活動狀況和孩子的體力調整順序。",
+    "traffic": "依食品路入口導航，購票進園。",
+    "address": "新竹市東區食品路66號",
+    "photo": {
+      "path": "/images/nearby/hsinchu-zoo.jpg",
+      "alt": "新竹市立動物園",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92/01.jpg"
+    },
+    "hours": "動物園開放時間為每週二至週日(週一休園)上午9點至下午5點，售票時間至下午4:30，這段時間民眾均可入場。週一若逢國定假期或連續假期，為服務遊客，本園仍然開放。",
+    "phone": "(03)5222194",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000055",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=0ce0b819-3b19-4983-a82e-65b29e9341f1&module=travel",
+    "background": "付費資訊：全票50元 ：12歲以上民眾。優待票25元 ：非新竹市民6歲以上至12歲以下。免費：未滿6歲之兒童、新竹市12歲以下兒童、年滿65歲以上、身心障礙者及其陪伴者1人。團體票：二十人以上全票團體或一次購買一百張以上全票，採八折優惠。徒步健行：新竹火車站出站=>右方新竹客運公車站旁進地下道=>請穿越到後火車站=>出道後左轉走到底=>見到陸橋跟地下道=>右轉往前直走=>過兩個紅綠燈=>就會見到城堡般的麗池=>往左邊走一分鐘後右邊就可見到動物園入口處。大眾運輸：新竹火車站→轉搭新竹客運公車１、２、３１路至公園站下車即到達。"
+  },
+  {
+    "slug": "spring-pool-studio",
+    "group": "車站與公園",
+    "name": "新竹春室Glass Studio + The POOL",
+    "description": "把春室排在玻璃博物館後，看玻璃材料如何延伸到工作室與日常器物。",
+    "traffic": "從新竹公園步行到春室館舍入口。",
+    "address": "新竹市東區東大路一段2號",
+    "photo": {
+      "path": "/images/nearby/spring-pool-studio.jpg",
+      "alt": "新竹春室Glass Studio + The POOL",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E6%98%A5%E5%AE%A4Glass_Studio___The_POOL/01.jpg"
+    },
+    "hours": "全館10:00-17:30(週一公休)",
+    "phone": "(03)5611039",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000069",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=a2a70300-c089-46d5-b545-6c14479ac74e&module=travel",
+    "background": "付費資訊：參觀免費，體驗須付費"
+  },
+  {
+    "slug": "railway-art-village",
+    "group": "車站與公園",
+    "name": "新竹市鐵道藝術村",
+    "description": "走到鐵道旁的舊倉庫看展覽空間，將倉庫長向立面與鐵道場景一起觀察。",
+    "traffic": "沿車站周邊行人路線到藝術村入口。",
+    "address": "新竹市東區花園街64號",
+    "photo": {
+      "path": "/images/nearby/railway-art-village.jpg",
+      "alt": "新竹市鐵道藝術村",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E6%96%B0%E7%AB%B9%E5%B8%82%E9%90%B5%E9%81%93%E8%97%9D%E8%A1%93%E6%9D%91/01.jpg"
+    },
+    "hours": "週二至週日09:00&nbsp-18:00",
+    "phone": "(03)5628933",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000008",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=36fc332e-6cf0-4b1a-abbb-a3c15d80320e&module=travel",
+    "background": "原來是台鐵建於民國30年新竹站的3-5號倉庫，104年登錄為歷史建築，濃濃的日式風格，從閒置空間廢棄角落結合舊倉庫的記憶，走出當代藝文空間的時代意義。新竹市府於90年成立「鐵道藝術村」，並於93年整修後開館，十餘年來，扶植了百餘位優秀駐村藝術家，館內分大展場、小賣店、追火車月台、多功能教室、駐村工作室及親子閱覽等區域。"
+  },
+  {
+    "slug": "eighteen-peaks",
+    "group": "近郊半日遊",
+    "name": "十八尖山",
+    "description": "從登山口循林蔭步道上行，按體力在第一段上坡後決定原路返回或繼續走。",
+    "traffic": "從城隍廟搭車至博愛街一側的登山入口。",
+    "address": "新竹市東區博愛街5巷53號",
+    "photo": {
+      "path": "/images/nearby/eighteen-peaks.jpg",
+      "alt": "十八尖山",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000052",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=d2b006d0-08b3-48ea-a921-051f36d1e795&module=travel",
+    "background": "自行開車：中山高速公路=>下新竹交流道=>接光復路(往新竹)=>左轉接食品路=>左轉接博愛街=>十八尖山。中山高速公路=>下新竹交流道=>接光復路(往新竹)=>左轉接食品路=>左轉接寶山路=>十八尖山。"
+  },
+  {
+    "slug": "green-grass-lake",
+    "group": "近郊半日遊",
+    "name": "青草湖",
+    "description": "在青草湖先沿湖岸散步，從步道取景，把橋與水面倒影一起收進畫面。",
+    "traffic": "從市中心搭車至明湖路青草湖入口。",
+    "address": "新竹市東區明湖路1075巷82號",
+    "photo": {
+      "path": "/images/nearby/green-grass-lake.jpg",
+      "alt": "青草湖",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E9%9D%92%E8%8D%89%E6%B9%96/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000058",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=da9f954f-6429-424a-be78-943d7df5662a&module=travel",
+    "background": "交通資訊：自行開車 : 國道1號=>下新竹交流道=>光復路往新竹市區方向行駛=>東大陸橋下南大路左轉到底接明湖路=>見煙波大飯店左轉進入即可抵達青草湖。國道3號=>下茄苳交流道(往新竹)=>右轉入柴橋路(117縣道)=>右轉環湖道路=>青草湖。"
+  },
+  {
+    "slug": "gaofeng-botanical-garden",
+    "group": "近郊半日遊",
+    "name": "高峰植物園",
+    "description": "沿植物園的林間路辨認植物與樹冠層，雨後選較平緩的路段走。",
+    "traffic": "由舊城搭車到高峰路，從植物園入口步行。",
+    "address": "新竹市東區高翠路、寶山路口",
+    "photo": {
+      "path": "/images/nearby/gaofeng-botanical-garden.jpg",
+      "alt": "高峰植物園",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E9%AB%98%E5%B3%B0%E6%A4%8D%E7%89%A9%E5%9C%92/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000034",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=62c4652e-5d2a-4834-a334-44498c7bbfba&module=travel",
+    "background": "高峰植物園設於1932年日治時代，原名「新竹州立赤土崎林業試驗場」，佔地二、三十公頃，培育多種本土植物及外來樹種，計有342種植物，目前並已發現40種鳥類及20種蟲類，四季還有候鳥行經或留鳥棲息，擁有豐美生態體系。"
+  },
+  {
+    "slug": "waterworks-intake",
+    "group": "近郊半日遊",
+    "name": "新竹水道取水口展示館",
+    "description": "先看取水設施如何服務城市，再對照館內展覽理解舊水道的工作方式。",
+    "traffic": "由舊城搭車前往公道五路一帶，依展示館地址導航。",
+    "address": "新竹市東區東勢街4號",
+    "photo": {
+      "path": "/images/nearby/waterworks-intake.jpg",
+      "alt": "新竹水道取水口展示館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E6%B0%B4%E9%81%93%E5%8F%96%E6%B0%B4%E5%8F%A3%E5%B1%95%E7%A4%BA%E9%A4%A8/01.jpg"
+    },
+    "hours": "每週二至週日上午9:00-12:00、下午1:00-5:00(每週一、選舉日及民俗節日休館)",
+    "phone": "(03)5160056",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000003",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=d7b12fae-08ed-46b2-a8cf-d9fd3d2f3685&module=travel",
+    "background": "市定古蹟名稱為「新竹水道-取水口」"
+  },
+  {
+    "slug": "hsinchu-fishing-port",
+    "group": "近郊半日遊",
+    "name": "新竹漁港",
+    "description": "走到南寮港邊看漁船進出，有海風的午後從岸邊拍港池和船影。",
+    "traffic": "從市區搭車往南寮，導航到新竹漁港。",
+    "address": "新竹市北區東西向快速道路西端終點附近，頭前溪出海口",
+    "photo": {
+      "path": "/images/nearby/hsinchu-fishing-port.jpg",
+      "alt": "新竹漁港",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000053",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=c6583791-8809-43c6-8bd6-376b63e4e68a&module=travel",
+    "background": "自南寮旅遊服務中心往風箏賽場大草坪方向走，跨越草坪後，即可到達。建議於白天來訪，並注意潮汐。"
+  },
+  {
+    "slug": "gangnan-canal-park",
+    "group": "近郊半日遊",
+    "name": "港南運河公園",
+    "description": "沿港南運河看筆直水道與兩側植栽，騎車經過時可停在休憩區看水景。",
+    "traffic": "從市區搭車到港南運河公園，或由海岸自行車路線銜接。",
+    "address": "新竹市香山區海埔路600號",
+    "photo": {
+      "path": "/images/nearby/gangnan-canal-park.jpg",
+      "alt": "港南運河公園",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/020_%E6%B8%AF%E5%8D%97%E9%81%8B%E6%B2%B3%E5%85%AC%E5%9C%92/01.jpg"
+    },
+    "hours": "全日開放",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000062",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=5b46c925-a716-4003-bb4b-0d8f87658c86&module=travel",
+    "background": "為了重新吸引市民來到優質水岸空間，市府於107年以生態第一優先、景觀再造、親水環境等三大目標，推動「港南運河親水再造計畫」。園區北側景觀區營造為兒童天堂，導入攀爬網、平衡木等特色共融遊具；南側則打造休閒臨水散步道並設置親水木平台，更有無邊際觀夕平台，讓民眾眺望美麗夕陽及海景。區內並設自行車驛站及兒童滑步車區。為維護整體環境，港南運河風景區全區禁止烤肉。"
+  },
+  {
+    "slug": "xiangshan-crab-trail",
+    "group": "近郊半日遊",
+    "name": "香山濕地賞蟹步道",
+    "description": "依潮汐及公告安排踏上賞蟹步道，退潮時從步道上看泥灘裡移動的小蟹。",
+    "traffic": "從市區搭車往香山濕地，先找賞蟹步道的入口。",
+    "address": "新竹市香山區中華路五段320巷35號",
+    "photo": {
+      "path": "/images/nearby/xiangshan-crab-trail.jpg",
+      "alt": "香山濕地賞蟹步道",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0%E8%B3%9E%E8%9F%B9%E6%AD%A5%E9%81%93/01.jpg"
+    },
+    "hours": "09:00–18:00",
+    "phone": "(03)5216121",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000050",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=fde27852-2673-4ef5-bacd-e72855b3d49a&module=travel",
+    "background": "放暑假來新竹與海有關來san海風啦！延續風情海岸的附近有著一片香山濕地賞蟹步道 ，潮間帶孕育出豐富生物，為新竹市沿岸最易親近的自然生態區，亦為新竹市沿岸最大生態資源。賞蟹步道全長250公尺，沿著步道可欣賞清白招潮蟹、萬歲大眼蟹蟹，和尚蟹等十多種螃蟹，退潮時「萬蟹奔騰」景象更是壯觀！非常適合親子同遊，收獲一趟戶外的生態保育知識旅行。香山濕地新竹市香山濕地為國家級重要濕地，由於具備了豐富的魚蟹資源，各地南遷北返的候鳥會選香山濕地作為休息站，時間對了，在香山濕地就能看到候鳥遷徙和繁衍。"
+  },
+  {
+    "slug": "xiangshan-station",
+    "group": "近郊半日遊",
+    "name": "香山火車站",
+    "description": "從站外看木構站房與出簷，可安排一段台鐵短程行程再回舊城吃飯。",
+    "traffic": "由台鐵新竹站搭有停靠香山站的區間車。",
+    "address": "新竹市香山區中華路5段349巷2弄7號",
+    "photo": {
+      "path": "/images/nearby/xiangshan-station.jpg",
+      "alt": "香山火車站",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/014_%E9%A6%99%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99/01.jpg"
+    },
+    "hours": "06:00-23:00",
+    "phone": "(03)5237441",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000025",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=e35b622e-0a75-4ff7-b180-8804777a07f0&module=travel",
+    "background": "市定古蹟名稱為「香山火車站(前香山驛)」",
+    "manager": "國營臺灣鐵路股份有限公司"
+  },
+  {
+    "slug": "xiangshan-tianhou-temple",
+    "group": "近郊半日遊",
+    "name": "香山天后宮",
+    "description": "到香山天后宮看媽祖廟的屋脊與廟埕，和海岸散步排在同一趟。",
+    "traffic": "由新竹市區搭車往香山，依廟名和地址導航。",
+    "address": "新竹市香山區中華路五段420巷191號",
+    "photo": {
+      "path": "/images/nearby/xiangshan-tianhou-temple.jpg",
+      "alt": "香山天后宮",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E9%A6%99%E5%B1%B1%E5%A4%A9%E5%90%8E%E5%AE%AE/01.jpg"
+    },
+    "hours": "06:00-20:00",
+    "phone": "(03)5374327",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000021",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=e0d22d13-a1ed-4957-a668-8051fc3027b7&module=travel",
+    "background": "香山天后宮座東偏北朝西北方位，早年臨海濱從廟埕外圍尚留有防波堤，近年開闢西濱快速道路，將海岸又往外推出許多。三川殿入口以一字型展開，中港間寛約小港間兩倍，一方面展現主從關係；一方面在視覺美學上也有較佳之效果。前後共用三柱，為一般小型傳統建築常見之構造形式。一字型入口使得廟貌開闊，加上中港間之螺紋抱鼓石，不若其他廟宇石獅為座，係因主神為媽祖的關係，顯現天后宮廟貌之特色。"
+  },
+  {
+    "slug": "science-park-museum",
+    "group": "近郊半日遊",
+    "name": "科學園區探索館",
+    "description": "用展示館整理新竹科學園區的發展脈絡，再把行程接回車站與舊城。",
+    "traffic": "從市區搭車至新竹科學園區，依探索館地址找到入口。",
+    "address": "新竹市東區科技五路1號",
+    "photo": {
+      "path": "/images/nearby/science-park-museum.jpg",
+      "alt": "科學園區探索館",
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%8E%A2%E7%B4%A2%E9%A4%A8/01.jpg"
+    },
+    "hours": "週一－週五 09:00-17:00",
+    "phone": "(03)5773311",
+    "fee": "",
+    "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000066",
+    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=1198a489-f9cc-45e0-9721-d496f0090ff0&module=travel",
+    "background": "台灣創新科技的發源地 #探索新竹東區不曉得有沒有人知道？現在看到的「科學園區探索館」，是民國69年園區成立時的 #第一批 16棟的 #標準廠房之一 ，而民國90年時的新竹科學園區成立，拆除了此區的15棟舊標準廠房陸續改建，僅將第16棟廠房整建為史料館，現在則是開放給民眾參觀的探索場域。館內展示了園區廠商的努力成果及竹科的發展歷史，不僅可落實發揮科學教育功能，平日也有許多學生前往參觀，除了能有助於了解產品創新發想與歷程，更有助於深化專案管理知識的學習，歡迎有興趣的朋友也前往一探唷！"
+  }
+]

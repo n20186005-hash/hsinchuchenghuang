@@ -1,6 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Photo from '../../components/Photo.astro';
+import places from '../../data/nearby.json';
+const guides = places.filter(place => place.photo);
+const groups = [...new Set(guides.map(place => place.group))];
 ---
 <Layout title="新竹城隍廟附近景點｜新竹市區散步攻略" description="新竹城隍廟夜市附近景點：東門城（迎曦門）、護城河親水公園、北門街老街，走路就到，可串成一站舊城半日遊。" ogImage="/images/east-gate.jpg">
   <section class="page-head">
@@ -21,6 +24,7 @@ import Photo from '../../components/Photo.astro';
           <h2>東門城（迎曦門）</h2>
           <p class="tailo">Gîng-hi-mn̂g</p>
           <p>新竹舊城「竹塹城」保存下來的重要城門地標，就在東門圓環中央，四周有親水廣場。從火車站走來城隍廟途中就會經過，是舊城散步的地標起點。</p>
+          <p><a href="/nearby/east-gate/">看景點詳情與地圖 →</a></p>
         </div>
       </article>
 
@@ -30,6 +34,7 @@ import Photo from '../../components/Photo.astro';
           <span class="pill pill--red">沿路就到</span>
           <h2>護城河親水公園</h2>
           <p>沿東門城旁的護城河整理成親水公園，有水、有樹、有椅子可休息。走到腳痠，坐下來歇腳剛好，也適合帶小孩散步。</p>
+          <p><a href="/nearby/city-moat/">看景點詳情與地圖 →</a></p>
         </div>
       </article>
 
@@ -39,6 +44,7 @@ import Photo from '../../components/Photo.astro';
           <span class="pill pill--red">城隍廟旁</span>
           <h2>北門街老店</h2>
           <p>城隍廟旁的北門街，是竹塹舊城的老街，有百年糕餅店與老店面。走過來看看老街景，順便買竹塹餅、肉餅做伴手。</p>
+          <p><a href="/nearby/changhe-temple/">看景點詳情與地圖 →</a></p>
         </div>
       </article>
     </div>
@@ -49,6 +55,19 @@ import Photo from '../../components/Photo.astro';
       <h2>把景點串成一條路線</h2>
       <p class="lede" style="margin-inline:auto">火車站 → 護城河 → 東門城 → 城隍廟夜市 → 北門街 → 東門市場。</p>
       <a class="btn btn-primary" href="/routes/#old-town-walk" style="margin-top:14px">看舊城半日路線 →</a>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>更多新竹景點專頁</h2>
+      {groups.map(group => (
+        <section>
+          <h3>{group}</h3>
+          <ul>{guides.filter(place => place.group === group).map(place => (
+            <li><a href={`/nearby/${place.slug}/`}>{place.name}</a> · {place.description}</li>
+          ))}</ul>
+        </section>
+      ))}
     </div>
   </section>
 </Layout>

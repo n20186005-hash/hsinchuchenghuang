@@ -12,6 +12,7 @@ const {
   ogImage = '/images/temple-night.jpg',
   ogImageAlt,
   jsonld,
+  showMainAttractionCoordinates = true,
 } = Astro.props;
 
 const fullTitle = title ? `${title}｜${site.name}` : `${site.name}｜必食美食、地圖、交通停車佮𨑨迌法`;
@@ -93,8 +94,10 @@ const allJsonLd = [...jsonldBlocks, websiteJsonLd, orgJsonLd, breadcrumbJsonLd].
   <!-- 地理位置（實體綁定） -->
   <meta name="geo.region" content="TW-HSZ" />
   <meta name="geo.placename" content="Hsinchu City" />
+  {showMainAttractionCoordinates && <>
   <meta name="geo.position" content={`${entity.latitude};${entity.longitude}`} />
   <meta name="ICBM" content={`${entity.latitude}, ${entity.longitude}`} />
+  </>}
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content={site.name} />
