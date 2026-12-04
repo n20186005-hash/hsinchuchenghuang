@@ -9,14 +9,39 @@
     "photo": {
       "path": "/images/nearby/east-gate.jpg",
       "alt": "迎曦門(東門城)的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/018_%E8%BF%8E%E6%9B%A6%E9%96%80%28%E6%9D%B1%E9%96%80%E5%9F%8E%29/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/018_%E8%BF%8E%E6%9B%A6%E9%96%80%28%E6%9D%B1%E9%96%80%E5%9F%8E%29/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000029",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=38b68f40-2bec-425a-887f-ae981d13b996&module=travel",
-    "background": "這座國定古蹟的正式名號是「竹塹城迎曦門」。"
+    "background": "這座國定古蹟的正式名號是「竹塹城迎曦門」。",
+    "look": "先看石砌城座，閣抬頭看頂層城樓。城門後壁的築城碑，會當佮圓環外口的現代街路做伙看。",
+    "walk": [
+      "行行人通道入廣場",
+      "對城座前行到城門後爿看碑",
+      "綴河岸行向護城河"
+    ],
+    "photoTip": "徛佇廣場內斜對城門，予石座的轉角佮厝頂攏入鏡。",
+    "faq": {
+      "q": "入圓環愛對車路行過去無？",
+      "a": "綴現場行人通道入廣場，毋通對圓環的車道直直斜穿。"
+    },
+    "mapQuery": "竹塹城迎曦門 新竹市東門圓環",
+    "visitContact": "新竹市政府",
+    "gallery": [
+      {
+        "path": "/images/nearby/east-gate-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/018_%E8%BF%8E%E6%9B%A6%E9%96%80%28%E6%9D%B1%E9%96%80%E5%9F%8E%29/02.jpg",
+        "alt": "迎曦門(東門城)，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ],
+    "managementNote": "迎曦門的古蹟資料佮參觀資訊會當對新竹市政府查詢。"
   },
   {
     "slug": "city-moat",
@@ -28,14 +53,39 @@
     "photo": {
       "path": "/images/nearby/city-moat.jpg",
       "alt": "護城河的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E8%AD%B7%E5%9F%8E%E6%B2%B3/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E8%AD%B7%E5%9F%8E%E6%B2%B3/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000042",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=8c261846-b01c-4dc4-9ec4-a145d302f5c1&module=travel",
-    "background": "護城河連接車站前廣場佮東門城。2016 年中央路到世界街彼段引地下水入河、種水草，閣設無障礙斜坡、踏石佮舞台。2020 年翻修林森路到中央路的河岸設施，留落原底的模樣。"
+    "background": "護城河連接車站前廣場佮東門城。2016 年中央路到世界街彼段引地下水入河、種水草，閣設無障礙斜坡、踏石佮舞台。2020 年翻修林森路到中央路的河岸設施，留落原底的模樣。",
+    "look": "河岸的踏石、圓形舞台佮斜坡，是後來整理親水空間的重點。對東門城行到世界街，會當比較城門邊仔佮種水草的河段。",
+    "walk": [
+      "對東門城落河岸",
+      "沿中央路方向看水草佮舞台",
+      "到世界街口轉去地面"
+    ],
+    "photoTip": "對橋頂順河道翕，予橋欄佮水面留一寡空間。",
+    "faq": {
+      "q": "推囡仔車愛按怎行？",
+      "a": "揀中央路、世界街段的斜坡通行，毋免綴踏石過河。"
+    },
+    "mapQuery": "護城河親水公園 新竹市東區中央路 世界街",
+    "manager": "新竹市政府",
+    "managementNote": "河岸整建佮親水設施由新竹市政府推動。",
+    "gallery": [
+      {
+        "path": "/images/nearby/city-moat-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E8%AD%B7%E5%9F%8E%E6%B2%B3/02.jpg",
+        "alt": "護城河，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "changhe-temple",
@@ -47,14 +97,39 @@
     "photo": {
       "path": "/images/nearby/changhe-temple.jpg",
       "alt": "長和宮的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E9%95%B7%E5%92%8C%E5%AE%AE/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E9%95%B7%E5%92%8C%E5%AE%AE/01.jpg",
+      "width": 1000,
+      "height": 683
     },
     "hours": "04:00~22:00",
     "phone": "(03)5267510",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000022",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=a4ec503b-0bfc-4af5-8b4c-0c5a3ac50597&module=travel",
-    "background": "1819 年佮 1866 年，竹塹的郊商攏捐錢重修長和宮。商人佇遮議事，廟嘛成做塹郊的會館。廟內奉祀媽祖佮水仙尊王，兩位攏是保庇行船的神明。"
+    "background": "1819 年佮 1866 年，竹塹的郊商攏捐錢重修長和宮。商人佇遮議事，廟嘛成做塹郊的會館。廟內奉祀媽祖佮水仙尊王，兩位攏是保庇行船的神明。",
+    "look": "先看廟埕向北門街開的格局，入內分開看媽祖佮水仙尊王的供奉空間，就知影商人議事佮行船信仰按怎牽做伙。",
+    "walk": [
+      "對北門街入廟埕",
+      "照廟內動線看正殿",
+      "出廟閣行去長和公園歇一下"
+    ],
+    "photoTip": "佇廟埕對三川門斜翕，予門面佮燈籠做伙入鏡。",
+    "faq": {
+      "q": "通毋通佇正殿翕相？",
+      "a": "先看廟內告示，尊重參拜的人；欲翕建築會當先對廟埕取景。"
+    },
+    "mapQuery": "長和宮 新竹市北區北門街135號",
+    "manager": "長和宮廟方",
+    "managementNote": "參拜佮祭典由長和宮廟方安排。",
+    "gallery": [
+      {
+        "path": "/images/nearby/changhe-temple-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E9%95%B7%E5%92%8C%E5%AE%AE/02.jpg",
+        "alt": "長和宮，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "prefectural-hall",
@@ -66,7 +141,9 @@
     "photo": {
       "path": "/images/nearby/prefectural-hall.jpg",
       "alt": "新竹市政府(新竹州廳)的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/015_%E6%96%B0%E7%AB%B9%E5%B8%82%E6%94%BF%E5%BA%9C%28%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%BB%B3%29/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/015_%E6%96%B0%E7%AB%B9%E5%B8%82%E6%94%BF%E5%BA%9C%28%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%BB%B3%29/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "禮拜一至禮拜五8:00-12:00，13:00-17:00",
     "phone": "(03)5216121",
@@ -74,7 +151,29 @@
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000026",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=b7b47373-fb13-4c12-b49c-4496ac3bce4e&module=travel",
     "background": "新竹州廳是日本時代的行政建築。看過紅磚壁、窗仔佮門廊，閣行去中山路的廟埕，兩種街景會當排佇仝一逝。",
-    "manager": "新竹市政府"
+    "manager": "新竹市政府",
+    "look": "中央門廊是正面的重心，兩爿紅磚牆佮一排窗仔對稱。行到街角再看建築深度，會比對正面看較清楚。",
+    "walk": [
+      "沿中正路到市府前",
+      "佇行人空間看正面",
+      "轉向中山路接舊城街區"
+    ],
+    "photoTip": "徛佇有行人空間的路爿，用門廊對正中線翕全景。",
+    "faq": {
+      "q": "辦公時間就通入去參觀無？",
+      "a": "州廳是辦公所在，建議對外口看；入內照市府的門禁佮公告。"
+    },
+    "mapQuery": "新竹州廳 新竹市北區中正路120號",
+    "managementNote": "新竹州廳是新竹市政府辦公的所在，入內照市府門禁。",
+    "gallery": [
+      {
+        "path": "/images/nearby/prefectural-hall-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/015_%E6%96%B0%E7%AB%B9%E5%B8%82%E6%94%BF%E5%BA%9C%28%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%BB%B3%29/02.jpg",
+        "alt": "新竹市政府(新竹州廳)，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "hsinchu-station",
@@ -86,7 +185,9 @@
     "photo": {
       "path": "/images/nearby/hsinchu-station.jpg",
       "alt": "新竹火車站的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E6%96%B0%E7%AB%B9%E7%81%AB%E8%BB%8A%E7%AB%99/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E6%96%B0%E7%AB%B9%E7%81%AB%E8%BB%8A%E7%AB%99/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "平日6:00~24:00",
     "phone": "(03)5237441",
@@ -94,7 +195,29 @@
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000027",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=fa91be25-8a2a-402b-b749-4d7be3d70b58&module=travel",
     "background": "這座國定古蹟的正式名號是「新竹火車站」。",
-    "manager": "國營臺灣鐵路股份有限公司"
+    "manager": "國營臺灣鐵路股份有限公司",
+    "look": "站頭正中央的鐘塔對齊大門，兩爿厝頂較低。先對站前看全棟，欲轉去夜市才沿中正路離開。",
+    "walk": [
+      "對前站出站",
+      "佇站前廣場看鐘塔佮站房",
+      "綴中正路行去東門城"
+    ],
+    "photoTip": "對站前廣場翕正面，把鐘塔佮兩翼的屋頂攏留入鏡。",
+    "faq": {
+      "q": "趕車閣想翕站房，對佗爿出站？",
+      "a": "揀前站，佇廣場就看會著站房正面，拍煞通直接轉入站。"
+    },
+    "mapQuery": "台鐵新竹車站 新竹市東區中華路二段445號",
+    "managementNote": "火車站由台鐵營運，站內動線佮班次照台鐵公告。",
+    "gallery": [
+      {
+        "path": "/images/nearby/hsinchu-station-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E6%96%B0%E7%AB%B9%E7%81%AB%E8%BB%8A%E7%AB%99/02.jpg",
+        "alt": "新竹火車站，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "prefectural-library",
@@ -106,14 +229,38 @@
     "photo": {
       "path": "/images/nearby/prefectural-library.jpg",
       "alt": "新竹州圖書館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%9C%96%E6%9B%B8%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%9C%96%E6%9B%B8%E9%A4%A8/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "07:00-21:00",
     "phone": "(03)5228587",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000014",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=2fc69f2e-37ef-46fb-9104-53b60393a4a3&module=travel",
-    "background": "這棟市定古蹟的正式名號是「新竹州圖書館」。"
+    "background": "這棟市定古蹟的正式名號是「新竹州圖書館」。",
+    "look": "對文化街看舊圖書館的屋簷、窗列佮街角外觀，閣比較中央路的新竹市美術館，兩棟舊公共建築佇街路的配置無仝。",
+    "walk": [
+      "對中央路斡入文化街",
+      "佇門牌 8 號看外觀",
+      "綴原路轉到中央路"
+    ],
+    "photoTip": "對街角安全的行人空間斜翕，予側面的窗仔做伙入鏡。",
+    "faq": {
+      "q": "舊州圖書館有開放內部無？",
+      "a": "行程先排外觀散步，欲入內先看館舍當日公告。"
+    },
+    "mapQuery": "新竹州圖書館 新竹市東區文化街8號",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/prefectural-library-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E5%B7%9E%E5%9C%96%E6%9B%B8%E9%A4%A8/02.jpg",
+        "alt": "新竹州圖書館，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "police-chief-residence",
@@ -125,14 +272,38 @@
     "photo": {
       "path": "/images/nearby/police-chief-residence.jpg",
       "alt": "新竹州警務部部長官舍的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/002_%E6%96%B0%E7%AB%B9%E5%B7%9E%E8%AD%A6%E5%8B%99%E9%83%A8%E9%83%A8%E9%95%B7%E5%AE%98%E8%88%8D/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/002_%E6%96%B0%E7%AB%B9%E5%B7%9E%E8%AD%A6%E5%8B%99%E9%83%A8%E9%83%A8%E9%95%B7%E5%AE%98%E8%88%8D/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "開館時間：11:00-17:00，休館時間：禮拜一、民俗節日、選舉日(實際開館時間，以現場公告為主。)",
     "phone": "(03)5350132",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000013",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=ddbaf7fd-4fe9-4539-b5ef-a95b6ead2eb8&module=travel",
-    "background": "這棟市定古蹟號做「新竹州警務部部長官舍」。開館佮展覽的消息會當看新竹市文化局公告。"
+    "background": "這棟市定古蹟號做「新竹州警務部部長官舍」。開館佮展覽的消息會當看新竹市文化局公告。",
+    "look": "看厝頂的瓦、屋簷的深度佮建築到庭院的距離。這是歇睏佮生活用的官舍，行到中央路的舊市役所就會當比較官署的規模。",
+    "walk": [
+      "對美術館行到 132 號",
+      "看臨街屋簷，若有開放就照指示入庭院",
+      "行回中央路"
+    ],
+    "photoTip": "對入口外爿斜翕，予屋簷佮樹仔做伙入鏡。",
+    "faq": {
+      "q": "看官舍需要參加導覽無？",
+      "a": "外觀會當對中央路看，入館佮導覽照文化局的展覽公告。"
+    },
+    "mapQuery": "新竹州警務部部長官舍 新竹市中央路132號",
+    "visitContact": "新竹市文化局",
+    "gallery": [
+      {
+        "path": "/images/nearby/police-chief-residence-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/002_%E6%96%B0%E7%AB%B9%E5%B7%9E%E8%AD%A6%E5%8B%99%E9%83%A8%E9%83%A8%E9%95%B7%E5%AE%98%E8%88%8D/02.jpg",
+        "alt": "新竹州警務部部長官舍，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "city-art-museum",
@@ -144,14 +315,38 @@
     "photo": {
       "path": "/images/nearby/city-art-museum.jpg",
       "alt": "新竹市美術館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "9:00-17:00(禮拜一及民俗節日休館)",
     "phone": "(03)5247218",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000010",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=8d673bf5-a68d-45c8-aae5-609ded9e3bfe&module=travel",
-    "background": "美術館所在的市定古蹟號做「新竹市役所」。"
+    "background": "美術館所在的市定古蹟號做「新竹市役所」。",
+    "look": "舊市役所的門面佮展間是兩種看法。先佇中央路看入口佮兩爿窗仔，入展間才照該期的作品動線看。",
+    "walk": [
+      "對中央路 116 號入館",
+      "看當期展覽",
+      "離館向 132 號接官舍"
+    ],
+    "photoTip": "佇館外好好仔翕門面，展間內欲翕先看作品旁的告示。",
+    "faq": {
+      "q": "落雨天通排這站無？",
+      "a": "會當排室內看展，出門前先看當工有開館抑是有換展。"
+    },
+    "mapQuery": "新竹市美術館 新竹市東區中央路116號",
+    "visitContact": "新竹市美術館",
+    "gallery": [
+      {
+        "path": "/images/nearby/city-art-museum-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8/02.jpg",
+        "alt": "新竹市美術館，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "image-museum",
@@ -163,14 +358,38 @@
     "photo": {
       "path": "/images/nearby/image-museum.jpg",
       "alt": "影像博物館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/005_%E5%BD%B1%E5%83%8F%E5%8D%9A%E7%89%A9%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/005_%E5%BD%B1%E5%83%8F%E5%8D%9A%E7%89%A9%E9%A4%A8/01.jpg",
+      "width": 999,
+      "height": 709
     },
     "hours": "禮拜二至禮拜日9:30-21:00，禮拜一休館",
     "phone": "(03)5285840",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000005",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=faf64bae-1d4c-479d-b4fb-ac215ac2c398&module=travel",
-    "background": "開館、票價佮放映場次攏會當對館方專頁揣著。"
+    "background": "開館、票價佮放映場次攏會當對館方專頁揣著。",
+    "look": "舊戲院面中正路的正面，會當看入口佮頂層開窗的排列。欲看放映，行程愛照場次排，才有時間閣轉去廟口。",
+    "walk": [
+      "對車站沿中正路行到館前",
+      "看外觀，若欲看電影就照場次入場",
+      "出來行向東門城"
+    ],
+    "photoTip": "佇行人空間對門面翕，留入口上方的窗仔。",
+    "faq": {
+      "q": "參觀外觀佮看電影愛仝款排時間無？",
+      "a": "看外觀會當佇散步途中停一下；欲看電影就先看場次佮票務。"
+    },
+    "mapQuery": "影像博物館 新竹市東區中正路65號",
+    "visitContact": "影像博物館",
+    "gallery": [
+      {
+        "path": "/images/nearby/image-museum-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/005_%E5%BD%B1%E5%83%8F%E5%8D%9A%E7%89%A9%E9%A4%A8/02.jpg",
+        "alt": "影像博物館，另外一个角度",
+        "width": 999,
+        "height": 704
+      }
+    ]
   },
   {
     "slug": "living-arts-center",
@@ -182,7 +401,9 @@
     "photo": {
       "path": "/images/nearby/living-arts-center.jpg",
       "alt": "國立新竹生活美學館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/001_%E5%9C%8B%E7%AB%8B%E6%96%B0%E7%AB%B9%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%B8%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/001_%E5%9C%8B%E7%AB%8B%E6%96%B0%E7%AB%B9%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%B8%E9%A4%A8/01.jpg",
+      "width": 999,
+      "height": 563
     },
     "hours": "9:00-17:00",
     "phone": "(03)5263176",
@@ -190,7 +411,29 @@
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000001",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=cd885290-8848-466d-acc3-2bee6891ae34&module=travel",
     "background": "新竹公會堂這陣厝有日本式佮西洋式的設計，修復了後會當入館看生活藝術展。注意吊錘窗仔透入來的光。1953 年設省立社會教育館，1955 年開館，2008 年改做國立新竹生活美學館。",
-    "manager": "國立新竹生活美學館"
+    "manager": "國立新竹生活美學館",
+    "look": "窗仔透光佮外牆的紅磚是兩个觀察重點。對街路看外觀，入館閣看窗光按怎落佇展間，會當體會公會堂修復了後的空間。",
+    "walk": [
+      "對武昌街入口入來",
+      "先看門面佮窗仔",
+      "照當期展覽動線行，再轉去廟口"
+    ],
+    "photoTip": "對門前斜翕紅磚佮窗列；入室內照展覽的相片規定。",
+    "faq": {
+      "q": "欲看窗仔佮建築，著跟展覽動線無？",
+      "a": "入館綴開放動線，無開放的房間佇外口觀察就好。"
+    },
+    "mapQuery": "國立新竹生活美學館 新竹市東區武昌街110號",
+    "managementNote": "這搭由國立新竹生活美學館營運，展覽佮參觀消息由館方公告。",
+    "gallery": [
+      {
+        "path": "/images/nearby/living-arts-center-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/001_%E5%9C%8B%E7%AB%8B%E6%96%B0%E7%AB%B9%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%B8%E9%A4%A8/02.jpg",
+        "alt": "國立新竹生活美學館，另外一个角度",
+        "width": 999,
+        "height": 562
+      }
+    ]
   },
   {
     "slug": "martial-arts-hall",
@@ -202,14 +445,38 @@
     "photo": {
       "path": "/images/nearby/martial-arts-hall.jpg",
       "alt": "新竹少年刑務所演武場的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E5%B0%91%E5%B9%B4%E5%88%91%E5%8B%99%E6%89%80%E6%BC%94%E6%AD%A6%E5%A0%B4/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E5%B0%91%E5%B9%B4%E5%88%91%E5%8B%99%E6%89%80%E6%BC%94%E6%AD%A6%E5%A0%B4/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "禮拜二至禮拜日，上午9時至下午5時，免費入館",
     "phone": "(03)5239705",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000006",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=422332f1-e29b-4adc-bb81-d6c9d02e8c17&module=travel",
-    "background": "市定古蹟的正式名號是「新竹少年刑務所演武場」。開館佮展覽的消息會當問新竹市文化局。"
+    "background": "市定古蹟的正式名號是「新竹少年刑務所演武場」。開館佮展覽的消息會當問新竹市文化局。",
+    "look": "行入庭院看屋簷投落的影，閣看木柱佮門框。舊演武場的建築尺度，佮外口街屋的店面有明顯的差別。",
+    "walk": [
+      "對廣州街 20 巷入來",
+      "佇庭院看木構外觀",
+      "有開放才入展間"
+    ],
+    "photoTip": "佇庭院揀斜角翕屋簷、柱仔佮門框。",
+    "faq": {
+      "q": "無開館猶有通看無？",
+      "a": "會當照現場開放範圍看外觀，莫迵入有管制的院區。"
+    },
+    "mapQuery": "新竹少年刑務所演武場 新竹市北區廣州街20巷18號、20號",
+    "visitContact": "新竹市文化局",
+    "gallery": [
+      {
+        "path": "/images/nearby/martial-arts-hall-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E5%B0%91%E5%B9%B4%E5%88%91%E5%8B%99%E6%89%80%E6%BC%94%E6%AD%A6%E5%A0%B4/02.jpg",
+        "alt": "新竹少年刑務所演武場，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "meatball-museum",
@@ -221,14 +488,39 @@
     "photo": {
       "path": "/images/nearby/meatball-museum.jpg",
       "alt": "進益摃丸文化會館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%80%B2%E7%9B%8A%E6%91%83%E4%B8%B8%E6%96%87%E5%8C%96%E6%9C%83%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%80%B2%E7%9B%8A%E6%91%83%E4%B8%B8%E6%96%87%E5%8C%96%E6%9C%83%E9%A4%A8/01.jpg",
+      "width": 1000,
+      "height": 703
     },
     "hours": "9:00~21:00規年攏有開 (除夕至初五期間之營業時間為9:00~17:00)",
     "phone": "(03)5251952",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000070",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=fcea87a9-3868-4412-b087-3777e3b74bd9&module=travel",
-    "background": "進益 2002 年開始做地方文史解說佮手作摃丸教學。親手搥肉、捏丸仔，就會使知影第一代佮第二代傳落來的工夫，做煞閣會當食家己做的摃丸湯。"
+    "background": "進益 2002 年開始做地方文史解說佮手作摃丸教學。親手搥肉、捏丸仔，就會使知影第一代佮第二代傳落來的工夫，做煞閣會當食家己做的摃丸湯。",
+    "look": "會館的重點是摃丸的手路。看搥肉、捏丸仔的步驟，再將手作的工序佮廟口碗內底的摃丸連起來。",
+    "walk": [
+      "對北門街入會館",
+      "先看摃丸解說",
+      "有排手作就照預約時間報到"
+    ],
+    "photoTip": "展區有開放翕相的時，對桌仔斜翕工具佮手作步驟。",
+    "faq": {
+      "q": "欲做摃丸愛先約無？",
+      "a": "出門前先問店家手作場次、費用佮收幾个人。"
+    },
+    "mapQuery": "進益摃丸文化會館 新竹市北區北門街31號",
+    "manager": "進益摃丸",
+    "managementNote": "會館是進益摃丸經營，摃丸體驗佮場次照店家安排。",
+    "gallery": [
+      {
+        "path": "/images/nearby/meatball-museum-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%80%B2%E7%9B%8A%E6%91%83%E4%B8%B8%E6%96%87%E5%8C%96%E6%9C%83%E9%A4%A8/02.jpg",
+        "alt": "進益摃丸文化會館，另外一个角度",
+        "width": 999,
+        "height": 562
+      }
+    ]
   },
   {
     "slug": "rose-bookstore",
@@ -240,14 +532,39 @@
     "photo": {
       "path": "/images/nearby/rose-bookstore.jpg",
       "alt": "玫瑰色二手書店的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E7%8E%AB%E7%91%B0%E8%89%B2%E4%BA%8C%E6%89%8B%E6%9B%B8%E5%BA%97/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E7%8E%AB%E7%91%B0%E8%89%B2%E4%BA%8C%E6%89%8B%E6%9B%B8%E5%BA%97/01.jpg",
+      "width": 999,
+      "height": 750
     },
     "hours": "禮拜一 - 禮拜日12:00-21:00，禮拜四公休",
     "phone": "(03)5230331",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000067",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=91ae0879-1af0-4696-8c31-9e77fcdc5a53&module=travel",
-    "background": "新竹舊街留落真濟老厝。北區集賢街的玫瑰色二手書店就是利用老厝開的冊店。"
+    "background": "新竹舊街留落真濟老厝。北區集賢街的玫瑰色二手書店就是利用老厝開的冊店。",
+    "look": "冊店佇集賢街老屋內底，行到門口先看街屋的尺度，入去才照冊櫃揀欲看的冊。",
+    "walk": [
+      "對集賢街揣店門",
+      "順規間店的冊櫃慢慢看",
+      "食飯時間才行轉廟口"
+    ],
+    "photoTip": "對街路看店面，毋通阻礙隔壁出入；欲翕店內先問店員。",
+    "faq": {
+      "q": "通共買來的小食提入冊店無？",
+      "a": "建議先食煞才入去，揀冊較方便，嘛袂弄糊著冊。"
+    },
+    "mapQuery": "玫瑰色二手書店 新竹市北區集賢街19號",
+    "manager": "玫瑰色二手書店",
+    "managementNote": "冊店由玫瑰色二手書店營運，開店佮店內活動照店家公告。",
+    "gallery": [
+      {
+        "path": "/images/nearby/rose-bookstore-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E7%8E%AB%E7%91%B0%E8%89%B2%E4%BA%8C%E6%89%8B%E6%9B%B8%E5%BA%97/02.jpg",
+        "alt": "玫瑰色二手書店，另外一个角度",
+        "width": 999,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "east-market",
@@ -255,18 +572,45 @@
     "name": "新竹東門市場",
     "description": "綴市場通道行入攤仔內底，日時看人買菜，欲食暗頓就先看各攤營業的時間。",
     "traffic": "對東門圓環行向大同路，到東門市場入口。",
-    "address": "新竹市東區大同路86號3樓",
+    "address": "新竹市東區大同路86號",
     "photo": {
       "path": "/images/nearby/east-market.jpg",
       "alt": "新竹東門市場的相片",
-      "url": "https://map.culture.tw/com/upload/baseImage/2025-01-12/147cf959-317c-45ee-bab4-ab417bf8b434/%E5%B8%82%E5%A0%B4%E5%A4%96%E8%A7%80.jpg"
+      "url": "https://map.culture.tw/com/upload/baseImage/2025-01-12/147cf959-317c-45ee-bab4-ab417bf8b434/%E5%B8%82%E5%A0%B4%E5%A4%96%E8%A7%80.jpg",
+      "width": 500,
+      "height": 333
     },
     "hours": "各攤開市佮收攤時間無仝，欲食啥先看彼攤的營業資訊。",
     "phone": "(03)5715131",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a25000000e_000040",
     "official": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a25000000e_000040",
-    "background": "東門市場 1900 年設立，是新竹早期的大型零售市場。早年有全新竹頭一座電動扶梯，除了賣菜、魚肉佮雜貨，嘛有進口物件、改衫、美髮、畫室佮沙茶火鍋。"
+    "background": "東門市場 1900 年設立，是新竹早期的大型零售市場。早年有全新竹頭一座電動扶梯，除了賣菜、魚肉佮雜貨，嘛有進口物件、改衫、美髮、畫室佮沙茶火鍋。",
+    "look": "大同路入去會看著舊市場的通道佮攤位配置。日頭看採買，暗時若欲專工來食一攤，先照攤商的開市時間排。",
+    "walk": [
+      "對大同路揣市場入口",
+      "沿主要通道看攤仔",
+      "照欲食的攤所在揀出口"
+    ],
+    "photoTip": "徛佇袂擋人買物件的路爿，翕招牌佮市場通道。",
+    "faq": {
+      "q": "樓頂辦公室的時間就是市場時間無？",
+      "a": "市場各攤各有開市佮收攤時間，先查欲去彼攤的資訊。"
+    },
+    "mapQuery": "新竹東門市場 新竹市東區大同路86號",
+    "visitContact": "欲食的市場攤商",
+    "gallery": [
+      {
+        "path": "/images/nearby/east-market-view.webp",
+        "url": "https://map.culture.tw/com/upload/baseImage/2025-01-12/9a4152c0-5c05-4832-8c8b-50978d4ba82d/%E6%97%A5%E6%94%A4%E8%80%81%E9%97%86.jpg",
+        "alt": "新竹東門市場，另外一个角度",
+        "width": 573,
+        "height": 860
+      }
+    ],
+    "manager": "新竹市政府產業發展處",
+    "managementNote": "公有市場的管理業務由市場管理員負責，受新竹市政府產業發展處指揮監督。各攤照家己的營業時間開市。",
+    "managementSource": "https://law.hccg.gov.tw/LawContent.aspx?id=FL021058"
   },
   {
     "slug": "central-park",
@@ -278,14 +622,38 @@
     "photo": {
       "path": "/images/nearby/central-park.jpg",
       "alt": "中央公園的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000038",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=b42f05c6-e7ae-4c0d-a30e-754510663c3d&module=travel",
-    "background": "公園佇中央路佮東大路邊仔，約 0.77 公頃，1991 年啟用。2016 年整修囡仔遊憩區，留草埔，嘛有予囡仔活動佮探索的遊具。"
+    "background": "公園佇中央路佮東大路邊仔，約 0.77 公頃，1991 年啟用。2016 年整修囡仔遊憩區，留草埔，嘛有予囡仔活動佮探索的遊具。",
+    "look": "園內通看草埔、步道佮囡仔遊戲空間按怎分區。陪囡仔來，先揣一个看會著遊具的所在坐落來。",
+    "walk": [
+      "對中央路入園",
+      "先到遊具區",
+      "休息了後沿外圍步道行轉街路"
+    ],
+    "photoTip": "對草埔邊翕樹蔭佮步道，避免翕入別人囡仔的面。",
+    "faq": {
+      "q": "佮舊城館舍仝一工按怎排？",
+      "a": "先看中央路的展館，囡仔欲歇抑是欲耍才行來公園。"
+    },
+    "mapQuery": "中央公園 新竹市東區中央路與東大路旁",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/central-park-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92/02.jpg",
+        "alt": "中央公園，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "changhe-park",
@@ -297,14 +665,38 @@
     "photo": {
       "path": "/images/nearby/changhe-park.jpg",
       "alt": "長和公園的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%95%B7%E5%92%8C%E5%85%AC%E5%9C%92/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%95%B7%E5%92%8C%E5%85%AC%E5%9C%92/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000037",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=b6cb0405-d324-41af-b2b9-905eaae20233&module=travel",
-    "background": "長和公園 1992 年落成。大榕仔是公園的地標，樹下有榕樹公廣場，公園嘛有花架、椅仔、走路徑佮籃球場。"
+    "background": "長和公園 1992 年落成。大榕仔是公園的地標，樹下有榕樹公廣場，公園嘛有花架、椅仔、走路徑佮籃球場。",
+    "look": "大榕仔是公園的中心。對樹下廣場行向涼亭佮慢跑路，會當看著街坊按怎使用這塊綠地。",
+    "walk": [
+      "對長和宮行來",
+      "先看榕樹公廣場",
+      "綴園內步道行去涼亭歇一下"
+    ],
+    "photoTip": "對廣場邊翕大榕仔的樹冠，留一寡路面看出樹的尺度。",
+    "faq": {
+      "q": "拜長和宮了後有所在坐無？",
+      "a": "行來長和公園，佇涼亭抑是公園椅仔歇睏。"
+    },
+    "mapQuery": "長和公園 新竹市北區",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/changhe-park-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/007_%E9%95%B7%E5%92%8C%E5%85%AC%E5%9C%92/02.jpg",
+        "alt": "長和公園，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "nanda-police-dormitory",
@@ -316,14 +708,38 @@
     "photo": {
       "path": "/images/nearby/nanda-police-dormitory.jpg",
       "alt": "南大路警察宿舍的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E5%8D%97%E5%A4%A7%E8%B7%AF%E8%AD%A6%E5%AF%9F%E5%AE%BF%E8%88%8D/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E5%8D%97%E5%A4%A7%E8%B7%AF%E8%AD%A6%E5%AF%9F%E5%AE%BF%E8%88%8D/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "禮拜二至禮拜日10:00-18:00（最後入場時間17:30）（每禮拜一休館，逢連續假日開館，連假後隔日休館。實際開館時間，以現場公告為主。)",
     "phone": "(03)5623006",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000004",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=97258285-0004-4116-9cf4-c1dd9d1cce33&module=travel",
-    "background": "登錄的歷史建築號做「南大路警察宿舍」。開館佮展覽消息會當問新竹市文化局。"
+    "background": "登錄的歷史建築號做「南大路警察宿舍」。開館佮展覽消息會當問新竹市文化局。",
+    "look": "宿舍散佇幾个門牌，觀察重點是連落去的矮厝頂、木壁佮院仔。照門牌參觀，仔細看各棟佮道路的關係。",
+    "walk": [
+      "沿南大路看各个門牌",
+      "揀有開的館舍入內",
+      "離開時沿人行空間接竹蓮街"
+    ],
+    "photoTip": "對行人空間斜翕矮厝頂佮外牆，毋通貼近住戶門口。",
+    "faq": {
+      "q": "幾棟宿舍攏是仝一个入口無？",
+      "a": "先照門牌揣欲去的彼棟，入內綴該館舍的告示。"
+    },
+    "mapQuery": "南大路警察宿舍 新竹市東區南大路145號",
+    "visitContact": "新竹市文化局",
+    "gallery": [
+      {
+        "path": "/images/nearby/nanda-police-dormitory-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E5%8D%97%E5%A4%A7%E8%B7%AF%E8%AD%A6%E5%AF%9F%E5%AE%BF%E8%88%8D/02.jpg",
+        "alt": "南大路警察宿舍，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "zhulian-temple",
@@ -335,14 +751,39 @@
     "photo": {
       "path": "/images/nearby/zhulian-temple.jpg",
       "alt": "竹蓮寺的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E7%AB%B9%E8%93%AE%E5%AF%BA/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E7%AB%B9%E8%93%AE%E5%AF%BA/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5244299",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000023",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=1725bee4-ba9f-4c14-ba70-45106e374d6e&module=travel",
-    "background": "竹蓮寺早年是鄭氏遺民的小祠堂，相傳鄉民對樹下迎觀音像入祠。乾隆四十八年王世傑捐地起廟。入廟會當看花窗、古匾佮畫作。"
+    "background": "竹蓮寺早年是鄭氏遺民的小祠堂，相傳鄉民對樹下迎觀音像入祠。乾隆四十八年王世傑捐地起廟。入廟會當看花窗、古匾佮畫作。",
+    "look": "對前埕看屋脊，入內閣看花窗佮古匾。花窗的雕工愛行近看，毋過徛位愛留予參拜的人過。",
+    "walk": [
+      "對竹蓮街到廟埕",
+      "照動線看花窗佮匾額",
+      "對原入口轉出來"
+    ],
+    "photoTip": "對廟埕斜翕門面佮屋脊，避免對參拜者揣鏡頭。",
+    "faq": {
+      "q": "竹蓮寺佮廟口夜市通排做伙無？",
+      "a": "會當先沿南大路行來看廟，才沿舊城街路轉去食飯。"
+    },
+    "mapQuery": "竹蓮寺 新竹市東區竹蓮街100號",
+    "manager": "竹蓮寺廟方",
+    "managementNote": "參拜佮廟內動線照竹蓮寺廟方指示。",
+    "gallery": [
+      {
+        "path": "/images/nearby/zhulian-temple-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/012_%E7%AB%B9%E8%93%AE%E5%AF%BA/02.jpg",
+        "alt": "竹蓮寺，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "hsinchu-park",
@@ -354,14 +795,38 @@
     "photo": {
       "path": "/images/nearby/hsinchu-park.jpg",
       "alt": "新竹公園的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/009_%E6%96%B0%E7%AB%B9%E5%85%AC%E5%9C%92/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/009_%E6%96%B0%E7%AB%B9%E5%85%AC%E5%9C%92/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5319756",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000020",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=12be8a8c-2692-4472-8656-c0093db82a5e&module=travel",
-    "background": "早年麗池通划船，這馬會當行九曲橋、佇涼亭看湖。風 livehouse、玻璃工藝博物館佮湖畔料亭攏佇附近。"
+    "background": "早年麗池通划船，這馬會當行九曲橋、佇涼亭看湖。風 livehouse、玻璃工藝博物館佮湖畔料亭攏佇附近。",
+    "look": "麗池的曲橋、亭仔佮岸邊樹影形成公園的主要水景。湖畔料亭佮館舍會當做散步途中的觀察點。",
+    "walk": [
+      "對公園入口行到麗池",
+      "行一段湖岸看曲橋佮亭仔",
+      "閣照興趣揀館舍"
+    ],
+    "photoTip": "徛佇湖岸較闊的步道，予曲橋佮水面倒影做伙入鏡。",
+    "faq": {
+      "q": "入公園就通入動物園佮博物館無？",
+      "a": "麗池會當單獨散步，欲入各館舍愛閣看彼个所在的票務佮時間。"
+    },
+    "mapQuery": "新竹公園 新竹市東區公園路",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/hsinchu-park-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/009_%E6%96%B0%E7%AB%B9%E5%85%AC%E5%9C%92/02.jpg",
+        "alt": "新竹公園，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "glass-museum",
@@ -373,14 +838,38 @@
     "photo": {
       "path": "/images/nearby/glass-museum.jpg",
       "alt": "玻璃工藝博物館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E7%8E%BB%E7%92%83%E5%B7%A5%E8%97%9D%E5%8D%9A%E7%89%A9%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E7%8E%BB%E7%92%83%E5%B7%A5%E8%97%9D%E5%8D%9A%E7%89%A9%E9%A4%A8/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "禮拜二~ 禮拜日 09:00~17:00，逐禮拜一、除夕及選舉日休館，賣票到16:30",
     "phone": "(03)5222194",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000011",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=6d9e8b7f-3f55-4a4c-8838-b07439fb83e1&module=travel",
-    "background": "全票 50 箍；軍警學生憑證佮 20 人以上團體優待票 30 箍。新竹市民憑證、65 歲以上、未滿 6 歲的囡仔、身心障礙者佮必要陪伴者一人通免票；新竹市國中小團體會當申請參觀。對火車站穿地下道到後站，行去東大陸橋再接公園路。"
+    "background": "全票 50 箍；軍警學生憑證佮 20 人以上團體優待票 30 箍。新竹市民憑證、65 歲以上、未滿 6 歲的囡仔、身心障礙者佮必要陪伴者一人通免票；新竹市國中小團體會當申請參觀。對火車站穿地下道到後站，行去東大陸橋再接公園路。",
+    "look": "看玻璃的厚薄、透光佮色水會當先徛遠，再行近看物件的輪廓。館外閣會當看公園內底的舊建築。",
+    "walk": [
+      "對麗池綴館舍指標行",
+      "先看展間的玻璃作品",
+      "出館轉去湖岸"
+    ],
+    "photoTip": "佇館外翕門廊佮樹蔭，展品翕相照館方規定。",
+    "faq": {
+      "q": "有新竹市民的免票規定無？",
+      "a": "市民帶身分證明，入館前照館方公告的證件佮票務辦理。"
+    },
+    "mapQuery": "玻璃工藝博物館 新竹市東區東大路一段2號",
+    "visitContact": "玻璃工藝博物館",
+    "gallery": [
+      {
+        "path": "/images/nearby/glass-museum-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E7%8E%BB%E7%92%83%E5%B7%A5%E8%97%9D%E5%8D%9A%E7%89%A9%E9%A4%A8/02.jpg",
+        "alt": "玻璃工藝博物館，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "confucius-temple",
@@ -392,14 +881,38 @@
     "photo": {
       "path": "/images/nearby/confucius-temple.jpg",
       "alt": "新竹孔廟的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%AD%94%E5%BB%9F/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%AD%94%E5%BB%9F/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "禮拜二~禮拜日(國定假日休館)",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000024",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=9975f04e-4ab5-4944-ae6a-6c3cc40cf617&module=travel",
-    "background": "登錄的歷史建築號做「新竹市孔廟」。"
+    "background": "登錄的歷史建築號做「新竹市孔廟」。",
+    "look": "對頭前向內看，前庭佮殿宇排出一條中軸。對側爿再看厝脊佮屋簷，會比直直行入去看較清楚。",
+    "walk": [
+      "對食品路揣入口",
+      "佇前庭看中軸",
+      "綴開放範圍行到側爿看屋簷"
+    ],
+    "photoTip": "徛佇前庭入口翕全景，用兩爿空間襯出中軸。",
+    "faq": {
+      "q": "祭典彼工的動線有仝款無？",
+      "a": "有祭典抑是活動就照現場指示，普通日仔通先看開放公告。"
+    },
+    "mapQuery": "新竹孔廟 新竹市東區公園路、東山路口",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/confucius-temple-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%AD%94%E5%BB%9F/02.jpg",
+        "alt": "新竹孔廟，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "hsinchu-zoo",
@@ -411,14 +924,39 @@
     "photo": {
       "path": "/images/nearby/hsinchu-zoo.jpg",
       "alt": "新竹市立動物園的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "禮拜二到禮拜日 09:00–17:00，16:30 煞賣票。禮拜一歇園；若拄著國定假日抑是連假，照園方公告。",
     "phone": "(03)5222194",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000055",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=0ce0b819-3b19-4983-a82e-65b29e9341f1&module=travel",
-    "background": "全票 50 箍，外縣市 6 歲以上未滿 12 歲優待票 25 箍。未滿 6 歲、新竹市未滿 12 歲、65 歲以上、身心障礙者佮陪伴者一人免票。20 人以上全票團體抑是一次買 100 張全票有八折。對車站可穿地下道到後站，沿東大陸橋方向行；坐公車先看當日班次。"
+    "background": "全票 50 箍，外縣市 6 歲以上未滿 12 歲優待票 25 箍。未滿 6 歲、新竹市未滿 12 歲、65 歲以上、身心障礙者佮陪伴者一人免票。20 人以上全票團體抑是一次買 100 張全票有八折。對車站可穿地下道到後站，沿東大陸橋方向行；坐公車先看當日班次。",
+    "look": "入園先看各區動物的所在，揀囡仔較想看的區行。動物歇睏就先去別區，留一寡時間予細漢的慢慢看。",
+    "walk": [
+      "對食品路入口買票",
+      "照園圖揀欲先看的展區",
+      "離園再行去麗池"
+    ],
+    "photoTip": "徛佇園方指定的觀察區翕相，毋通越過欄杆抑是開閃光燈。",
+    "faq": {
+      "q": "想佮新竹公園排仝一逝，要先去佗位？",
+      "a": "動物園有最後售票時間，先排入園，出來才行無須買票的湖岸。"
+    },
+    "mapQuery": "新竹市立動物園 新竹市東區食品路66號",
+    "manager": "新竹市立動物園",
+    "managementNote": "市立動物園由園方負責園內的動物照護、參觀動線佮售票。",
+    "gallery": [
+      {
+        "path": "/images/nearby/hsinchu-zoo-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/013_%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92/02.jpg",
+        "alt": "新竹市立動物園，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "spring-pool-studio",
@@ -430,14 +968,39 @@
     "photo": {
       "path": "/images/nearby/spring-pool-studio.jpg",
       "alt": "新竹春室Glass Studio + The POOL的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E6%98%A5%E5%AE%A4Glass_Studio___The_POOL/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E6%98%A5%E5%AE%A4Glass_Studio___The_POOL/01.jpg",
+      "width": 999,
+      "height": 750
     },
     "hours": "全館10:00-17:30(禮拜一公休)",
     "phone": "(03)5611039",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000069",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=a2a70300-c089-46d5-b545-6c14479ac74e&module=travel",
-    "background": "入館參觀免費，欲參加體驗愛另外付費。"
+    "background": "入館參觀免費，欲參加體驗愛另外付費。",
+    "look": "這站會當看玻璃物件的用途，閣留意玻璃工作室佮展示空間按怎配合。欲體驗先預留彼个場次的時間。",
+    "walk": [
+      "對公園行到春室",
+      "看展示佮器物",
+      "有預約才照場次入體驗區"
+    ],
+    "photoTip": "入內先問店員通翕的範圍，欲翕器物通用側光看玻璃色水。",
+    "faq": {
+      "q": "看展佮手作攏愛買票無？",
+      "a": "一般參觀佮付費體驗各有安排，欲做手作先問店家。"
+    },
+    "mapQuery": "新竹春室Glass Studio + The POOL 新竹市東區東大路一段2號",
+    "manager": "春室",
+    "managementNote": "春室的玻璃展示佮體驗由館方安排，報名先看該期活動。",
+    "gallery": [
+      {
+        "path": "/images/nearby/spring-pool-studio-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/006_%E6%96%B0%E7%AB%B9%E6%98%A5%E5%AE%A4Glass_Studio___The_POOL/02.jpg",
+        "alt": "新竹春室Glass Studio + The POOL，另外一个角度",
+        "width": 999,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "railway-art-village",
@@ -449,14 +1012,39 @@
     "photo": {
       "path": "/images/nearby/railway-art-village.jpg",
       "alt": "新竹市鐵道藝術村的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E6%96%B0%E7%AB%B9%E5%B8%82%E9%90%B5%E9%81%93%E8%97%9D%E8%A1%93%E6%9D%91/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E6%96%B0%E7%AB%B9%E5%B8%82%E9%90%B5%E9%81%93%E8%97%9D%E8%A1%93%E6%9D%91/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "禮拜二至禮拜日09:00-18:00",
     "phone": "(03)5628933",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000008",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=36fc332e-6cf0-4b1a-abbb-a3c15d80320e&module=travel",
-    "background": "遮原底是台鐵 1941 年起的新竹站 3 到 5 號倉庫，2015 年登錄歷史建築。市府 2001 年成立藝術村，2004 年整修開館。這馬有展場、月台、工作室佮囡仔看冊的所在。"
+    "background": "遮原底是台鐵 1941 年起的新竹站 3 到 5 號倉庫，2015 年登錄歷史建築。市府 2001 年成立藝術村，2004 年整修開館。這馬有展場、月台、工作室佮囡仔看冊的所在。",
+    "look": "倉庫長長的外牆佮鐵道平行，空間原底是收貯物件，這馬拿來做展覽，就會看著舊用途留落來的尺度。",
+    "walk": [
+      "對車站行去藝術村",
+      "先看倉庫外觀",
+      "有開展才照指引入展間"
+    ],
+    "photoTip": "徛佇開放區斜翕倉庫長面，毋通為著翕相行入軌道用地。",
+    "faq": {
+      "q": "無展覽猶值得行過去無？",
+      "a": "若對鐵道倉庫有興趣，會當對開放區看外觀，入館先查檔期。"
+    },
+    "mapQuery": "新竹市鐵道藝術村 新竹市東區花園街64號",
+    "manager": "新竹市政府",
+    "managementNote": "新竹市政府設立鐵道藝術村，展覽佮入館照場館公告。",
+    "gallery": [
+      {
+        "path": "/images/nearby/railway-art-village-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E6%96%B0%E7%AB%B9%E5%B8%82%E9%90%B5%E9%81%93%E8%97%9D%E8%A1%93%E6%9D%91/02.jpg",
+        "alt": "新竹市鐵道藝術村，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "eighteen-peaks",
@@ -468,14 +1056,38 @@
     "photo": {
       "path": "/images/nearby/eighteen-peaks.jpg",
       "alt": "十八尖山的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000052",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=d2b006d0-08b3-48ea-a921-051f36d1e795&module=travel",
-    "background": "駛車對國道一號新竹交流道落來，綴光復路向市區，接食品路，再揀博愛街抑是寶山路彼爿的入口。"
+    "background": "駛車對國道一號新竹交流道落來，綴光復路向市區，接食品路，再揀博愛街抑是寶山路彼爿的入口。",
+    "look": "重點是樹蔭內底的斜坡，無一定愛行規圈。頭一段會當看石階佮林下植被，再照天氣佮體力決定行偌遠。",
+    "walk": [
+      "對博愛街登山口起行",
+      "沿有指標的主線行到頭一段歇睏點",
+      "袂欲踅圈就原路轉落來"
+    ],
+    "photoTip": "佇步道較闊的斜坡邊翕樹蔭，毋通阻著人上下山。",
+    "faq": {
+      "q": "雨落了後欲行佗段？",
+      "a": "揀主步道較平的所在，避開濕滑石階，地面傷滑就折返。"
+    },
+    "mapQuery": "十八尖山 新竹市東區博愛街5巷53號",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/eighteen-peaks-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1/02.jpg",
+        "alt": "十八尖山，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "green-grass-lake",
@@ -487,14 +1099,38 @@
     "photo": {
       "path": "/images/nearby/green-grass-lake.jpg",
       "alt": "青草湖的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E9%9D%92%E8%8D%89%E6%B9%96/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E9%9D%92%E8%8D%89%E6%B9%96/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000058",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=da9f954f-6429-424a-be78-943d7df5662a&module=travel",
-    "background": "駛國道一號對新竹交流道落來，可接光復路、南大路佮明湖路。駛國道三號對茄苳交流道落來，接柴橋路閣斡入環湖道路。"
+    "background": "駛國道一號對新竹交流道落來，可接光復路、南大路佮明湖路。駛國道三號對茄苳交流道落來，接柴橋路閣斡入環湖道路。",
+    "look": "湖面、橋仔佮岸邊的草木是三項看點。佇湖邊散步，先看近岸水影，再換一个角度看橋。",
+    "walk": [
+      "對明湖路入口近湖岸",
+      "行一段較平的步道",
+      "想歇就沿原路轉去入口"
+    ],
+    "photoTip": "對步道翕橋的斜面佮水影，風較細的時倒影較清楚。",
+    "faq": {
+      "q": "愛行規圈才看會著景無？",
+      "a": "行一段湖岸就看會著橋佮水面，照體力原路踅轉嘛會使。"
+    },
+    "mapQuery": "青草湖 新竹市東區明湖路1075巷82號",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/green-grass-lake-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/016_%E9%9D%92%E8%8D%89%E6%B9%96/02.jpg",
+        "alt": "青草湖，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "gaofeng-botanical-garden",
@@ -506,14 +1142,38 @@
     "photo": {
       "path": "/images/nearby/gaofeng-botanical-garden.jpg",
       "alt": "高峰植物園的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E9%AB%98%E5%B3%B0%E6%A4%8D%E7%89%A9%E5%9C%92/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E9%AB%98%E5%B3%B0%E6%A4%8D%E7%89%A9%E5%9C%92/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000034",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&serno=62c4652e-5d2a-4834-a334-44498c7bbfba&module=travel",
-    "background": "植物園 1932 年設立，原底號做「新竹州立赤土崎林業試驗場」。園內有本地種佮外地引入的樹種，四季有人看著留鳥佮過境的候鳥。"
+    "background": "植物園 1932 年設立，原底號做「新竹州立赤土崎林業試驗場」。園內有本地種佮外地引入的樹種，四季有人看著留鳥佮過境的候鳥。",
+    "look": "這搭原底是林業試驗場，行林內會當比較樹冠高低佮樹種。毋通為著看植物行入草木內底。",
+    "walk": [
+      "對高峰路揣入口",
+      "沿主步道揀一段林蔭路",
+      "落雨了後對較平的路折返"
+    ],
+    "photoTip": "徛佇步道邊仰頭翕樹冠，予步道邊仔留入鏡看深度。",
+    "faq": {
+      "q": "欲看樹一定愛行到內底無？",
+      "a": "對主步道就會當看本地佮引入的樹木，照腳力揀行程。"
+    },
+    "mapQuery": "高峰植物園 新竹市東區高翠路、寶山路口",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/gaofeng-botanical-garden-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/004_%E9%AB%98%E5%B3%B0%E6%A4%8D%E7%89%A9%E5%9C%92/02.jpg",
+        "alt": "高峰植物園，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "waterworks-intake",
@@ -525,14 +1185,38 @@
     "photo": {
       "path": "/images/nearby/waterworks-intake.jpg",
       "alt": "新竹水道取水口展示館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E6%B0%B4%E9%81%93%E5%8F%96%E6%B0%B4%E5%8F%A3%E5%B1%95%E7%A4%BA%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E6%B0%B4%E9%81%93%E5%8F%96%E6%B0%B4%E5%8F%A3%E5%B1%95%E7%A4%BA%E9%A4%A8/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "逐禮拜二至禮拜日上午9:00-12:00、下午1:00-5:00(逐禮拜一、選舉日及民俗節日休館)",
     "phone": "(03)5160056",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000003",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=27&serno=d7b12fae-08ed-46b2-a8cf-d9fd3d2f3685&module=travel",
-    "background": "這座市定古蹟的正式名號是「新竹水道－取水口」。"
+    "background": "這座市定古蹟的正式名號是「新竹水道－取水口」。",
+    "look": "看取水口的立面佮出入口，入館才照展示了解河水按怎入設施。舊建築佮展品會當互相比對。",
+    "walk": [
+      "到展示館入口",
+      "先看取水口外觀",
+      "照展間順序看取水佮供水的關係"
+    ],
+    "photoTip": "對館前開放區正面翕立面，留入口佮兩爿窗仔。",
+    "faq": {
+      "q": "看水道古蹟愛照展館時間無？",
+      "a": "欲入館了解取水設備，先查開館；水工設施管制區毋通入去。"
+    },
+    "mapQuery": "新竹水道取水口展示館 新竹市東區東勢街4號",
+    "visitContact": "新竹水道取水口展示館",
+    "gallery": [
+      {
+        "path": "/images/nearby/waterworks-intake-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E6%96%B0%E7%AB%B9%E6%B0%B4%E9%81%93%E5%8F%96%E6%B0%B4%E5%8F%A3%E5%B1%95%E7%A4%BA%E9%A4%A8/02.jpg",
+        "alt": "新竹水道取水口展示館，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "hsinchu-fishing-port",
@@ -544,14 +1228,38 @@
     "photo": {
       "path": "/images/nearby/hsinchu-fishing-port.jpg",
       "alt": "新竹漁港的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000053",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=c6583791-8809-43c6-8bd6-376b63e4e68a&module=travel",
-    "background": "對南寮旅遊服務中心向放風吹的大草埔行，過草埔就會到港邊。建議日頭猶咧的時陣來，行前先看潮水。"
+    "background": "對南寮旅遊服務中心向放風吹的大草埔行，過草埔就會到港邊。建議日頭猶咧的時陣來，行前先看潮水。",
+    "look": "港池有船、碼頭佮防波設施。對岸邊看工作動線，遊客逐家徛佇開放區，毋通擋著漁船卸貨。",
+    "walk": [
+      "對南寮旅遊服務中心行向大草埔",
+      "綴步道到港邊",
+      "沿開放水岸原路轉去"
+    ],
+    "photoTip": "佇開放岸邊斜翕泊船佮港池，海風大就離水邊較遠。",
+    "faq": {
+      "q": "南寮港佮新竹漁港愛揣啥物名稱？",
+      "a": "導航用「新竹漁港」佮新竹市北區，行程會當對南寮旅遊服務中心開始。"
+    },
+    "mapQuery": "新竹漁港 南寮 新竹市北區",
+    "visitContact": "新竹市政府旅遊資訊",
+    "gallery": [
+      {
+        "path": "/images/nearby/hsinchu-fishing-port-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/011_%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF/02.jpg",
+        "alt": "新竹漁港，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "gangnan-canal-park",
@@ -563,14 +1271,39 @@
     "photo": {
       "path": "/images/nearby/gangnan-canal-park.jpg",
       "alt": "港南運河公園的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/020_%E6%B8%AF%E5%8D%97%E9%81%8B%E6%B2%B3%E5%85%AC%E5%9C%92/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/020_%E6%B8%AF%E5%8D%97%E9%81%8B%E6%B2%B3%E5%85%AC%E5%9C%92/01.jpg",
+      "width": 999,
+      "height": 666
     },
     "hours": "規工開放",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000062",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=5b46c925-a716-4003-bb4b-0d8f87658c86&module=travel",
-    "background": "市府 2018 年開始整修運河水岸。北爿有攀爬網佮平衡木，南爿有水岸步道、木平台佮看日落的平台。園區有自行車驛站佮囡仔滑步車區，全區禁止烘肉。"
+    "background": "市府 2018 年開始整修運河水岸。北爿有攀爬網佮平衡木，南爿有水岸步道、木平台佮看日落的平台。園區有自行車驛站佮囡仔滑步車區，全區禁止烘肉。",
+    "look": "北爿看囡仔遊具，南爿看水岸步道佮木平台。運河直直的線條，佇水邊會看著佮海岸無仝的景。",
+    "walk": [
+      "對北爿入口入園",
+      "沿運河行向南爿平台",
+      "騎車的人對標示路線接轉海岸車道"
+    ],
+    "photoTip": "徛佇木平台對水道翕長景，欲拍日落就留意離開的時間。",
+    "faq": {
+      "q": "會當佇公園烘肉無？",
+      "a": "全區禁止烘肉。欲歇睏食物件，揀開放的休憩區。"
+    },
+    "mapQuery": "港南運河公園 新竹市香山區海埔路600號",
+    "manager": "新竹市政府",
+    "managementNote": "運河水岸由新竹市政府推動整建，包含北爿遊具佮南爿的親水平台。",
+    "gallery": [
+      {
+        "path": "/images/nearby/gangnan-canal-park-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/020_%E6%B8%AF%E5%8D%97%E9%81%8B%E6%B2%B3%E5%85%AC%E5%9C%92/02.jpg",
+        "alt": "港南運河公園，另外一个角度",
+        "width": 999,
+        "height": 666
+      }
+    ]
   },
   {
     "slug": "xiangshan-crab-trail",
@@ -582,14 +1315,39 @@
     "photo": {
       "path": "/images/nearby/xiangshan-crab-trail.jpg",
       "alt": "香山濕地賞蟹步道的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0%E8%B3%9E%E8%9F%B9%E6%AD%A5%E9%81%93/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0%E8%B3%9E%E8%9F%B9%E6%AD%A5%E9%81%93/01.jpg",
+      "width": 999,
+      "height": 562
     },
-    "hours": "09:00–18:00",
+    "hours": "開放時段照潮汐佮香山濕地公告。",
     "phone": "(03)5216121",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000050",
-    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=25&serno=fde27852-2673-4ef5-bacd-e72855b3d49a&module=travel",
-    "background": "步道約 250 公尺，通看清白招潮蟹、萬歲大眼蟹佮和尚蟹。香山濕地是國家級重要濕地，魚蟹濟，嘛是候鳥南來北去歇睏的所在。"
+    "official": "https://ssw.hccg.gov.tw/posts/154",
+    "background": "步道約 250 公尺，通看清白招潮蟹、萬歲大眼蟹佮和尚蟹。香山濕地是國家級重要濕地，魚蟹濟，嘛是候鳥南來北去歇睏的所在。",
+    "look": "退潮露出來的塗灘是觀察重點。沿步道看蟹仔出入空孔，亦會當比較近岸佮較遠的泥面。",
+    "walk": [
+      "先對照潮汐佮開放公告",
+      "對指定入口行步道",
+      "看煞原路轉去入口"
+    ],
+    "photoTip": "徛佇步道內側用望遠翕蟹，毋通跋落塗灘追。",
+    "faq": {
+      "q": "每一工攏通照固定鐘點入步道無？",
+      "a": "先看香山濕地公告佮潮汐，照彼工開放的時段去。"
+    },
+    "mapQuery": "香山濕地賞蟹步道 新竹市香山區",
+    "manager": "新竹市政府",
+    "managementNote": "新竹市政府香山濕地生態網公告賞蟹步道開放時段佮封閉資訊。",
+    "gallery": [
+      {
+        "path": "/images/nearby/xiangshan-crab-trail-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/008_%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0%E8%B3%9E%E8%9F%B9%E6%AD%A5%E9%81%93/02.jpg",
+        "alt": "香山濕地賞蟹步道，另外一个角度",
+        "width": 999,
+        "height": 562
+      }
+    ]
   },
   {
     "slug": "xiangshan-station",
@@ -601,7 +1359,9 @@
     "photo": {
       "path": "/images/nearby/xiangshan-station.jpg",
       "alt": "香山火車站的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/014_%E9%A6%99%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/014_%E9%A6%99%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "06:00-23:00",
     "phone": "(03)5237441",
@@ -609,7 +1369,29 @@
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000025",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=e35b622e-0a75-4ff7-b180-8804777a07f0&module=travel",
     "background": "市定古蹟的正式名號是「香山火車站（前香山驛）」。",
-    "manager": "國營臺灣鐵路股份有限公司"
+    "manager": "國營臺灣鐵路股份有限公司",
+    "look": "面向站頭看木造外牆佮出簷，閣想像小站按怎遮雨佮引導旅客。拍站房佮坐車會當排做一逝。",
+    "walk": [
+      "搭有停靠的區間車",
+      "出站到站前看木造站房",
+      "照回程班次入站"
+    ],
+    "photoTip": "佇站外斜翕屋簷佮門窗，月台內照台鐵規定。",
+    "faq": {
+      "q": "每班區間車攏停香山無？",
+      "a": "照台鐵當工時刻表揀有停靠香山的車，順紲查回程。"
+    },
+    "mapQuery": "香山火車站 新竹市香山區中華路5段349巷2弄7號",
+    "managementNote": "香山站由台鐵營運，木造站房猶原是旅客出入的小站。",
+    "gallery": [
+      {
+        "path": "/images/nearby/xiangshan-station-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/014_%E9%A6%99%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99/02.jpg",
+        "alt": "香山火車站，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "xiangshan-tianhou-temple",
@@ -621,14 +1403,39 @@
     "photo": {
       "path": "/images/nearby/xiangshan-tianhou-temple.jpg",
       "alt": "香山天后宮的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E9%A6%99%E5%B1%B1%E5%A4%A9%E5%90%8E%E5%AE%AE/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E9%A6%99%E5%B1%B1%E5%A4%A9%E5%90%8E%E5%AE%AE/01.jpg",
+      "width": 1000,
+      "height": 750
     },
     "hours": "06:00-20:00",
     "phone": "(03)5374327",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000021",
     "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=26&serno=e0d22d13-a1ed-4957-a668-8051fc3027b7&module=travel",
-    "background": "廟早年倚海，廟埕外有防波堤，西濱快速道路開闢了後海岸線向外徙。三川殿三個門排做一逝，中門闊約邊門兩倍。中門邊的螺紋抱鼓石是看廟門的重點。"
+    "background": "廟早年倚海，廟埕外有防波堤，西濱快速道路開闢了後海岸線向外徙。三川殿三個門排做一逝，中門闊約邊門兩倍。中門邊的螺紋抱鼓石是看廟門的重點。",
+    "look": "對廟埕看三川殿的三個入口，中央門較闊，邊仔的螺紋抱鼓石適合行近看。",
+    "walk": [
+      "對廟埕看門面",
+      "照參拜動線入內",
+      "出廟才紲去海岸方向"
+    ],
+    "photoTip": "對前埕翕三門並排，欲看抱鼓石就揀袂擋門的角度。",
+    "faq": {
+      "q": "海岸行踏進前通先拜廟無？",
+      "a": "會當先排廟埕佮殿前，離開才依地圖接去欲行的海岸地點。"
+    },
+    "mapQuery": "香山天后宮 新竹市香山區中華路五段420巷191號",
+    "manager": "香山天后宮廟方",
+    "managementNote": "廟埕佮殿內的參拜安排照香山天后宮廟方公告。",
+    "gallery": [
+      {
+        "path": "/images/nearby/xiangshan-tianhou-temple-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/010_%E9%A6%99%E5%B1%B1%E5%A4%A9%E5%90%8E%E5%AE%AE/02.jpg",
+        "alt": "香山天后宮，另外一个角度",
+        "width": 1000,
+        "height": 750
+      }
+    ]
   },
   {
     "slug": "science-park-museum",
@@ -640,13 +1447,39 @@
     "photo": {
       "path": "/images/nearby/science-park-museum.jpg",
       "alt": "科學園區探索館的相片",
-      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%8E%A2%E7%B4%A2%E9%A4%A8/01.jpg"
+      "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%8E%A2%E7%B4%A2%E9%A4%A8/01.jpg",
+      "width": 999,
+      "height": 562
     },
     "hours": "禮拜一－禮拜五 09:00-17:00",
     "phone": "(03)5773311",
     "fee": "",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000066",
-    "official": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=32&serno=1198a489-f9cc-45e0-9721-d496f0090ff0&module=travel",
-    "background": "這棟是 1980 年園區成立時頭一批 16 棟標準廠房之一。其他 15 棟陸續改建，第 16 棟留落來做史料館，這馬展示竹科的發展佮廠商做出來的成果。"
+    "official": "https://web.sipa.gov.tw/explore/",
+    "background": "這棟是 1980 年園區成立時頭一批 16 棟標準廠房之一。其他 15 棟陸續改建，第 16 棟留落來做史料館，這馬展示竹科的發展佮廠商做出來的成果。",
+    "look": "這棟留落來的標準廠房，本身就是竹科的歷史。先看廠房的外觀，再入館照展品看園區早期到這馬的變化。",
+    "walk": [
+      "對園區道路揣探索館",
+      "先看舊廠房外觀",
+      "入館對發展沿革行到產業展示"
+    ],
+    "photoTip": "對館舍入口翕外觀；室內揀館方准翕相的展示。",
+    "faq": {
+      "q": "拜六禮拜欲去參觀通無？",
+      "a": "資料列的是平日開館，欲排假日行程先看探索館公告。"
+    },
+    "mapQuery": "科學園區探索館 新竹市東區科技五路1號",
+    "visitContact": "科學園區探索館",
+    "gallery": [
+      {
+        "path": "/images/nearby/science-park-museum-view.webp",
+        "url": "https://hsinchuemap.tw/XmlImages/%E6%99%AF%E9%BB%9E/003_%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%8E%A2%E7%B4%A2%E9%A4%A8/02.jpg",
+        "alt": "科學園區探索館，另外一个角度",
+        "width": 999,
+        "height": 562
+      }
+    ],
+    "manager": "國家科學及技術委員會新竹科學園區管理局",
+    "managementNote": "科學園區探索館由新竹科學園區管理局提供參觀、展覽佮預約資訊。"
   }
 ]

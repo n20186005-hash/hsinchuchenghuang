@@ -514,7 +514,7 @@ const jsonld = [attractionJsonLd, faqJsonLd];
   </section>
 
   <!-- 9. 附近景點 -->
-  <section class="section band-cream">
+  <section class="section band-cream" id="nearby">
     <div class="wrap">
       <div class="row-head">
         <div>
@@ -524,12 +524,12 @@ const jsonld = [attractionJsonLd, faqJsonLd];
         <a class="btn btn-ghost hide-mobile" href="/nearby/">看全部 →</a>
       </div>
       <div class="grid grid-3" style="margin-top:24px">
-        <a class="card" href="/nearby/#east-gate">
+        <a class="card" href="/nearby/east-gate/">
           <img class="card__img" src="/images/east-gate.jpg" alt={`${entity.landmarks[0]} near ${entity.shortName}`} loading="lazy" />
           <div class="card__body"><h3 class="card__title">東門城（迎曦門）</h3>
             <p>新竹舊城保存落來的重要城門地標，行路就到。</p></div>
         </a>
-        <a class="card" href="/nearby/#moat">
+        <a class="card" href="/nearby/city-moat/">
           <img class="card__img" src="/images/temple-day.jpg" alt={`${entity.landmarks[1]} near ${entity.shortName}`} loading="lazy" />
           <div class="card__body"><h3 class="card__title">護城河親水公園</h3>
             <p>對火車站行來城隍廟途中，通沿河散步歇睏。</p></div>
@@ -540,6 +540,12 @@ const jsonld = [attractionJsonLd, faqJsonLd];
             <p>城隍廟邊仔的老街，通看竹塹舊城的百年店面。</p></div>
         </a>
       </div>
+      <nav class="nearby-links" aria-label="附近景點的行踏路線">
+        <a class="btn btn-ghost" href="/nearby/east-market/">東門市場 →</a>
+        <a class="btn btn-ghost" href="/nearby/hsinchu-park/">新竹公園 →</a>
+        <a class="btn btn-ghost" href="/nearby/xiangshan-crab-trail/">香山濕地 →</a>
+        <a class="btn btn-primary" href="/nearby/">看全部附近景點 →</a>
+      </nav>
     </div>
   </section>
 
@@ -678,6 +684,7 @@ const jsonld = [attractionJsonLd, faqJsonLd];
   .faq-a p { margin: 0; color: var(--ink-soft); }
 
   /* bands */
+  .nearby-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
   .band-cream { background: linear-gradient(180deg, var(--cream-2), var(--cream)); }
   .band-red {
     background: linear-gradient(160deg, var(--red), var(--red-dark));
