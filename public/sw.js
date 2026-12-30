@@ -42,6 +42,14 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // 五線地圖離線的時，毋通改送首頁。
+  if ([
+    '/hsinchu-travel-map',
+    '/hsinchu-travel-map/',
+    '/hsinchu-travel-map.html',
+    '/hsinchu-travel-map/index.html',
+  ].includes(url.pathname)) return;
+
   // 即時資料毋通落快取
   if (NEVER_CACHE.some((p) => url.pathname.startsWith(p))) return;
 

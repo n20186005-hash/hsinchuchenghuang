@@ -1,0 +1,182 @@
+---
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import BottomNav from '../../components/BottomNav.astro';
+import places from '../../data/nearby.json';
+const title = '新竹𨑨迌地圖｜對城隍廟到香山，五條半日路線';
+const description = '揀一條新竹半日路線，對城隍廟行舊城、入山看樹、去海墘看蟳仔、𤆬囡仔踅公園，抑是坐火車去香山。照圖看逐站愛留偌久、按怎接車佮買票。';
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const free = '散步免票，免預約';
+const shrine = '參拜免票，免預約';
+const routes = [
+  {
+    id:'A', name:'人文・竹塹城內行透透', color:'#a43925', hours:'3–4 點鐘',
+    lead:'頭一擺來，對迎曦門向西行，食飽才轉北門街。愛看古早城牆佮廟的木雕，透早較好停落來看。',
+    path:'M308 145 Q277 157 246 146 T233 83',
+    stops:[
+      ['east-gate',308,145,'08:30','20','新竹站沿中正路行 8–12 分','廣場免票，免預約','行人通道入廣場，對石砌城座看上去，才看會清楚城樓的比例。'],
+      ['temple',246,146,'09:10','50','沿東門街向西行 10–15 分',shrine,'佇三川殿看藻井，入殿看大鐵算盤。參拜了留半點鐘佇廟口食米粉。'],
+      ['changhe-temple',233,83,'10:50','30','沿北門街向北行 12–18 分',shrine,'對廟埕看媽祖宮佮隔壁水仙宮，揣兩爿屋脊接做伙的所在。']
+    ],
+    tip:'廟會人濟就讓陣頭先過，毋通徛佇門口翕相。行轉新竹站留 25–35 分，欲聽解說才另外問導覽。',
+    url:'https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=31', label:'內政部的長和宮雙宮介紹'
+  },
+  {
+    id:'B', name:'生態・對山林行到湖岸', color:'#226044', hours:'4–5 點鐘',
+    lead:'愛看樹仔、聽鳥仔叫的人，趁日頭猶未炎先行山路。兩个山跤用車接，尾站佇青草湖歇睏食點心。',
+    path:'M461 293 Q477 357 420 377 T290 437',
+    stops:[
+      ['eighteen-peaks',461,293,'07:30','60','新竹站坐計程車到博愛街登山口 10–20 分',free,'揀大路行半點鐘就回頭，轉去原登山口接車。'],
+      ['gaofeng-botanical-garden',420,377,'09:00','45','坐車到寶山路附近入口 10–20 分',free,'照樹名牌比看覓樹皮佮葉仔。若有圍起來，綴開放的路行原路轉去。'],
+      ['green-grass-lake',290,437,'10:15','45','坐車到明湖路湖邊 15–25 分',free,'揀一段湖岸看水鳥，留時間坐咧看水面，免一定愛踅規圈。']
+    ],
+    tip:'進前先約好接車的路口，食晝留 45 分，坐車轉新竹站閣留 20–30 分。落雨了後山路若滑，就減一站。',
+    url:places.find(p=>p.slug==='gaofeng-botanical-garden').source, label:'交通部觀光署的高峰植物園資料'
+  },
+  {
+    id:'C', name:'濱海・南寮順海岸向南', color:'#165884', hours:'4–5 點鐘',
+    lead:'愛翕海景的人，先查賞蟹步道彼工幾點開，對尾站倒算出門時間。下跤是下晡步道有開的排法。',
+    path:'M152 54 C107 91 118 141 82 180 S42 277 42 328',
+    stops:[
+      ['hsinchu-fishing-port',152,54,'12:30','50','新竹站坐車去南寮 20–35 分',free,'佇開放的港邊看船仔，食晝另外留 40 分，予作業的車通行。'],
+      ['gangnan-canal-park',82,180,'14:30','35','坐車向南到海埔路 15–25 分',free,'沿運河行一小段，看橋佮水面倒影，風若大就提早轉去接車。'],
+      ['xiangshan-crab-trail',42,328,'15:35','35','坐車到西濱路三段 500 巷 17 號附近 20–30 分','散客照公告時段自由行，免約導覽','徛佇步道頂等招潮蟹探頭，毋通落去塗跤掠。']
+    ],
+    tip:'進前約好回程車，轉新竹站留 25–40 分。若無開就留佇港南，毋通照退潮時間家己入去。',
+    url:'https://ssw.hccg.gov.tw/',label:'查香山濕地逐工的步道開放時間'
+  },
+  {
+    id:'D', name:'親子・新竹公園慢慢仔踅', color:'#784282', hours:'3–4 點鐘',
+    lead:'𤆬囡仔出門，先看動物，才歇睏、看玻璃。三站攏佇公園這一帶，免一直搬囡仔車上車落車。',
+    path:'M457 215 Q437 178 406 215 T369 176',
+    stops:[
+      ['hsinchu-zoo',457,215,'09:00','75','新竹站坐車到食品路入口 10–15 分','散客現場買票，優待愛帶證件','先予囡仔揀兩種想欲看的動物，逐區慢慢仔看，毋通餵食。'],
+      ['hsinchu-park',406,215,'10:25','30','出園綴公園步道行 5–10 分',free,'揣樹跤坐，啉水、去便所，才決定猶欲入館無。'],
+      ['glass-museum',369,176,'11:05','45','照指標行去東大路一段 5–10 分','散客現場買票，團體導覽先問館方','揀一件有色的玻璃，換角度看光透過去有啥物無仝。']
+    ],
+    tip:'禮拜一動物園佮玻璃館通常歇睏，連假先查公告。食晝留半點鐘，坐車轉新竹站留 10–20 分。',
+    url:'https://zoo-info.hccg.gov.tw/visit/price/',label:'查動物園票價佮優待資格'
+  },
+  {
+    id:'E', name:'鄉野・坐慢車去香山庄頭', color:'#80510c', hours:'2.5–4 點鐘',
+    lead:'愛看老車頭佮海口庄頭的人，揀有停香山的區間車。對市區的鐘塔看到木造站房，閣去看庄內拜媽祖的所在。',
+    path:'M314 224 Q251 318 126 429 L77 397',
+    stops:[
+      ['hsinchu-station',314,224,'08:30','20','對城隍廟沿東門街接中正路行 15–25 分','站前免票，入站乘車愛買票','先看鐘塔，入站進前對好去轉兩班車的時間。'],
+      ['xiangshan-station',126,429,'09:15','20','坐區間車約 10–15 分，等車另外算','站外看免票，普通區間車免訂位','出站對側爿看木造站房的屋簷，毋通行入鐵枝路。'],
+      ['xiangshan-tianhou-temple',77,397,'10:00','35','進前約計程車到中華路五段 420 巷，車程 10–15 分',shrine,'行入廟埕看三川殿的螺仔形抱鼓石，想看覓以前海岸離庄頭偌近。']
+    ],
+    tip:'約原車轉香山站，車程 10–15 分。等車佮轉乘留 40–60 分，閣坐區間車轉新竹約 10–15 分。班距傷長就直接坐車轉市區。',
+    url:'https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime',label:'台鐵查新竹佮香山去轉時刻'
+  }
+];
+const faq = [
+ ['干焦兩點鐘，行佗位？','新竹站行到迎曦門，閣去城隍廟食點心就轉去。長和宮留後一擺，較袂趕車。'],
+ ['城隍廟敢愛買祭典的票？','平常入廟參拜免買票。若有收費的導覽抑是旅行團，彼是另外的服務。祭典動線聽現場安排。'],
+ ['無開車敢有法度𨑨迌？','舊城用行的就好。公園一帶落車了後行路就到。欲去香山庄頭，先對好區間車佮接送。'],
+ ['冬天風若真透，𤆬囡仔欲去佗？','海墘風大就換去公園區，先查玻璃館有開無。若拄著歇館，改行短短的廟口食旅。']
+];
+const guide = routes.map(r=>({...r, stops:r.stops.map(([slug,x,y,time,stay,ride,fee,note],i)=>{
+  const place = places.find(p=>p.slug===slug);
+  return {x,y,time,stay,ride,fee,note,code:r.id+(i+1),name:place?.name ?? '新竹都城隍廟',href:place ? '/nearby/'+slug+'/' : '/temple/'};
+})}));
+---
+<!doctype html>
+<html lang="nan-Hant-TW">
+<head>
+    <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+    <template data-adsense-disabled><script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script></template>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={new URL('/images/temple-arch.jpg',Astro.site).href} />
+</head>
+<body>
+<Header />
+<main id="main" class="wrap">
+  <p><a href="/">頭頁</a> ／ <a href="/routes/">𨑨迌路線</a></p>
+  <h1>{title}</h1>
+  <p>欲行舊城，看 A。欲入山抑是吹海風，看 B、C。𤆬囡仔揀 D，想欲坐火車落庄揀 E。一晡揀一條就好，免對海墘趕轉山跤。</p>
+  <div class="atlas" id="atlas">
+    <figure>
+      <div class="pan" tabindex="0" role="region" aria-label="新竹地圖，會當左右捲動"><svg viewBox="0 0 510 510" role="img" aria-labelledby="maptitle mapdesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="maptitle">新竹市五條路線示意圖</title>
+        <desc id="mapdesc">頂北下南。西北南寮、西南香山，舊城東爿有公園，東南爿是山林。逐站編號對照索引。</desc>
+        <rect width="510" height="510" rx="20" fill="#faf0da"/>
+        <path d="M0 0H185 Q159 112 101 200 T58 510H0Z" fill="#b4dce1"/>
+        <path d="M510 262 Q441 239 370 340 T256 510H510Z" fill="#dce5bd"/>
+        <path d="M246 451q-24 -29 18 -27t47 33q-34 32 -65 -6" fill="#7db9c9"/>
+        <path d="M24 86q12 10 24 0t24 0M20 103q12 10 24 0t24 0M402 315l19 -34 19 34m-70 32 19 -34 19 34M460 64V22l-8 16m8 -16 8 16" fill="none" stroke="#345950" stroke-width="3"/>
+        <g fill="#39362c" font-size="18" font-weight="700">
+          <text x="25" y="65">南寮</text><text x="451" y="88">北</text>
+          <text x="277" y="102">舊城</text><text x="366" y="261">新竹公園</text>
+          <text x="79" y="478">香山</text><text x="264" y="486">青草湖</text>
+        </g>
+        {guide.map(r=><g>
+          <path d={r.path} fill="none" stroke={r.color} stroke-width="5" stroke-dasharray="9 6"/>
+          {r.stops.map(s=><g transform={'translate('+s.x+' '+s.y+')'}>
+            <circle r="21" fill={r.color} stroke="white" stroke-width="2"/>
+            <text y="6" fill="white" font-size="18" font-weight="700" text-anchor="middle">{s.code}</text>
+          </g>)}
+        </g>)}
+      </svg></div>
+      <figcaption>原創示意圖，無照比例。細螢幕向左右拖看全圖。欲揣食的，看<a href="/map/">廟口地圖</a>。</figcaption>
+    </figure>
+    <nav aria-label="五線逐站索引">
+      {guide.map(r=><div style={{'--line':r.color}}>
+        <a href={'#'+r.id}><strong>{r.id}　{r.name}</strong></a>
+        {r.stops.map(s=><a href={'#'+s.code}>{s.code}　{s.name}</a>)}
+      </div>)}
+    </nav>
+  </div>
+  <p>下跤是建議到站時間，車程佮行路時間是排路線用的估算。塞車、等車抑是歇睏，愛閣加留時間。點地名看地址佮詳細介紹。</p>
+  {guide.map(r=><section id={r.id} style={{'--line':r.color}}>
+    <h2>{r.id}　{r.name}</h2><strong>{r.hours}</strong>
+    <p>{r.lead}</p>
+    {r.stops.map(s=><article id={s.code}>
+      <h3>{s.code}　<a href={s.href}>{s.name}</a></h3>
+      <b>{s.time} 到・留 {s.stay} 分</b>
+      <p>{s.ride}。{s.note}</p>
+      <small>{s.fee}</small>
+    </article>)}
+    <p>{r.tip}</p>
+    <a href={r.url}>{r.label} ↗</a>　<a href="#atlas">轉去看圖 ↑</a>
+  </section>)}
+  <h2>出門進前</h2>
+  <p>夏天透早行山，冬天去海墘先看<a href="/weather/">風勢佮雨勢</a>。出門彼工再查開館佮車班，欲約接送就先講好時間佮上下車所在。</p>
+  <p>對海外來，先查入境佮簽證規定。護照、保險佮行程留備份，手機先存地圖。臺灣常用 110V 扁插頭，先看充電器合用無。坐車帶交通卡，食小食帶現金，買票進前先問會使刷卡無。</p>
+  <p>人濟的所在顧好皮包，入廟穿插整齊，欲翕人先問。一般食小食免另外予小費。報警拍 110，救護抑是火警拍 119。<a href="https://travel.tycg.gov.tw/zh-tw/travel/plans">來臺旅行資訊 ↗</a></p>
+  <h2>逐家定定問</h2>
+  {faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+</main>
+<Footer />
+<BottomNav />
+</body>
+</html>
+<style>
+  main{padding-block:2rem 4rem;font-size:18px;line-height:1.8;overflow-wrap:anywhere}
+  h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.4}
+  h2{margin-top:2rem;line-height:1.5}
+  p{margin:.8rem 0}
+  main a{text-decoration:underline;text-underline-offset:.2em}
+  main a:focus-visible,summary:focus-visible{outline:3px solid #165884;outline-offset:3px}
+  .atlas{display:grid;gap:1.5rem;align-items:center;margin-block:2rem}
+  @media(min-width:900px){.atlas{grid-template-columns:1.2fr 1fr}}
+  figure{margin:0;min-width:0}.pan{overflow-x:auto}
+  svg{display:block;width:100%;min-width:465px}
+  nav div,article{padding:.6rem 1rem;border-left:5px solid var(--line);background:#fffaf1;margin-bottom:.7rem}
+  nav a{display:inline-block;font-size:16px;color:#342d21;margin-right:.9rem;padding:.35rem 0}
+  nav a:first-child{display:block;color:var(--line);font-size:18px}
+  [id]{scroll-margin-top:110px}
+  section{max-width:48rem;margin-inline:auto;border-top:3px dashed var(--line);margin-top:2rem}
+  section h2,article b{color:var(--line)}
+  small,figcaption{font-size:16px}
+  summary{cursor:pointer;font-weight:bold;padding:.8rem 0}
+</style>

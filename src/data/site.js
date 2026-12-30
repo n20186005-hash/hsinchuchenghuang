@@ -44,6 +44,7 @@ export const footerNav = [
       { href: '/food/', label: '廟口美食總覽' },
       { href: '/routes/', label: '依時間與人群選路線' },
       { href: '/nearby/', label: '附近景點' },
+      { href: '/hsinchu-travel-map/', label: '新竹五線𨑨迌地圖' },
     ],
   },
   {
